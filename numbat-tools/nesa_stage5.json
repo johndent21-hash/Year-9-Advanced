@@ -1,0 +1,2764 @@
+[
+ {
+  "codename": "fa0379c0d0",
+  "title": "Logarithms (Path)",
+  "outcomes": [
+   {
+    "code": "MA5-LOG-P-01",
+    "desc": "establishes and applies the laws of logarithms to solve problems (Path: Adv)"
+   }
+  ],
+  "groups": [
+   {
+    "title": "Examine logarithms both numerically and graphically",
+    "code": "MA_K_10_CG_LOG_ALY",
+    "items": [
+     {
+      "code": "ma_k_10_cp_log_aly_stg5_01",
+      "title": "Define the term logarithm : the logarithm of a number to any positive base a is the index to which a is raised to give this number"
+     },
+     {
+      "code": "ma_k_10_cp_log_aly_stg5_02",
+      "title": "Recognise equivalence where y=a^x is equivalent to x=loga⁡y where a>0 and a≠1"
+     },
+     {
+      "code": "ma_k_10_cp_log_aly_stg5_03",
+      "title": "Translate statements expressing a number in index form into equivalent statements expressing the logarithm of the number"
+     },
+     {
+      "code": "ma_k_10_cp_log_aly_stg5_04",
+      "title": "Use graphing applications to compare and contrast graphs for the functions y=a^x and y=loga⁡x"
+     },
+     {
+      "code": "ma_k_10_cp_log_aly_stg5_05",
+      "title": "Generalise that y=loga⁡x is an increasing function when a>1 and decreasing when 0<a<1"
+     }
+    ]
+   },
+   {
+    "title": "Establish and apply the laws of logarithms to solve problems",
+    "code": "MA_K_10_CG_LOG_THM",
+    "items": [
+     {
+      "code": "ma_k_10_cp_log_thm_stg5_01",
+      "title": "Deduce laws of logarithms from laws of indices"
+     },
+     {
+      "code": "ma_k_10_cp_log_thm_stg5_02",
+      "title": "Establish and use a variety of logarithmic results"
+     },
+     {
+      "code": "ma_k_10_cp_log_thm_stg5_03",
+      "title": "Apply the laws of logarithms to evaluate and simplify expressions"
+     },
+     {
+      "code": "ma_k_10_cp_log_thm_stg5_04",
+      "title": "Solve simple equations that involve exponents or logarithms"
+     },
+     {
+      "code": "ma_k_10_cp_log_thm_stg5_05",
+      "title": "Examine logarithmic scales and explain their use in various contexts"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "codename": "fa0ac6000c",
+  "title": "Algebraic techniques B (Path)",
+  "outcomes": [
+   {
+    "code": "MA5-ALG-P-01",
+    "desc": "simplifies algebraic fractions involving indices, and expands and factorises algebraic expressions (Path: Adv)"
+   }
+  ],
+  "groups": [
+   {
+    "title": "Apply the 4 operations involving algebraic fractions with pronumerals in the denominator",
+    "code": "MA_K_10_CG_ATB_APA",
+    "items": [
+     {
+      "code": "ma_k_10_cp_atb_apa_stg5_01",
+      "title": "Simplify algebraic fractions , including those involving indices"
+     },
+     {
+      "code": "ma_k_10_cp_atb_apa_stg5_02",
+      "title": "Simplify expressions that involve operations with algebraic fractions, including algebraic fractions that involve pronumerals in the denominator and/or indices"
+     }
+    ]
+   },
+   {
+    "title": "Factorise algebraic expressions by taking out a common algebraic factor",
+    "code": "MA_K_10_CG_ATB_OUT",
+    "items": [
+     {
+      "code": "ma_k_10_cp_atb_out_stg5_01",
+      "title": "Factorise algebraic expressions , including those involving indices, by determining the highest common factors (HCF) including negative coefficients /pronumerals"
+     }
+    ]
+   },
+   {
+    "title": "Expand binomial products and factorise monic quadratic expressions",
+    "code": "MA_K_10_CG_ATB_BIN",
+    "items": [
+     {
+      "code": "ma_k_10_cp_atb_bin_stg5_01",
+      "title": "Expand binomial products"
+     },
+     {
+      "code": "ma_k_10_cp_atb_bin_stg5_02",
+      "title": "Factorise monic quadratic trinomial expressions"
+     },
+     {
+      "code": "ma_k_10_cp_atb_bin_stg5_03",
+      "title": "Solve problems involving expansion and factorisation of algebraic expressions"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "codename": "fa0b12861f",
+  "title": "Data analysis A",
+  "outcomes": [
+   {
+    "code": "MA5-DAT-C-01",
+    "desc": "compares and analyses datasets using summary statistics and graphical representations"
+   }
+  ],
+  "groups": [
+   {
+    "title": "Examine standard deviation as a measure of spread",
+    "code": "MA_K_10_CG_DNN_SMS",
+    "items": [
+     {
+      "code": "ma_k_10_cp_dnn_sms_stg5_01",
+      "title": "Identify standard deviation as a measure of spread"
+     },
+     {
+      "code": "ma_k_10_cp_dnn_sms_stg5_02",
+      "title": "Calculate the standard deviation of a small dataset using digital tools"
+     },
+     {
+      "code": "ma_k_10_cp_dnn_sms_stg5_03",
+      "title": "Compare small datasets using standard deviation"
+     }
+    ]
+   },
+   {
+    "title": "Determine quartiles and interquartile range",
+    "code": "MA_K_10_CG_DNN_DQI",
+    "items": [
+     {
+      "code": "ma_k_10_cp_dnn_dqi_stg5_01",
+      "title": "Determine the 5-number summary for sets of numerical data"
+     },
+     {
+      "code": "ma_k_10_cp_dnn_dqi_stg5_02",
+      "title": "Determine the 5-number summary from graphical representations"
+     },
+     {
+      "code": "ma_k_10_cp_dnn_dqi_stg5_03",
+      "title": "Determine the interquartile range (IQR) for datasets"
+     },
+     {
+      "code": "ma_k_10_cp_dnn_dqi_stg5_04",
+      "title": "Compare and explain the relative merits of range and IQR as measures of spread"
+     }
+    ]
+   },
+   {
+    "title": "Represent datasets using box plots and use them to compare datasets",
+    "code": "MA_K_10_CG_DNN_RDU",
+    "items": [
+     {
+      "code": "ma_k_10_cp_dnn_rdu_stg5_01",
+      "title": "Represent numerical datasets using a box plot to display the median , upper and lower quartiles , and maximum and minimum values"
+     },
+     {
+      "code": "ma_k_10_cp_dnn_rdu_stg5_02",
+      "title": "Compare 2 or more numerical datasets using parallel box plots drawn on the same scale"
+     },
+     {
+      "code": "ma_k_10_cp_dnn_rdu_stg5_03",
+      "title": "Compare and contrast the centres, spreads and shapes of 2 or more numerical datasets, using box plots and numerical statistics, including the 5-number summary"
+     },
+     {
+      "code": "ma_k_10_cp_dnn_rdu_stg5_04",
+      "title": "Determine quartiles from datasets displayed in histograms and dot plots, and represent these as a box plot"
+     },
+     {
+      "code": "ma_k_10_cp_dnn_rdu_stg5_05",
+      "title": "Identify and describe skewness or symmetry of datasets displayed in histograms, dot plots and box plots"
+     },
+     {
+      "code": "ma_k_10_cp_dnn_rdu_stg5_06",
+      "title": "Interpret box plots to draw conclusions and make inferences about the dataset"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "codename": "fa0e151fb2",
+  "title": "Equations A",
+  "outcomes": [
+   {
+    "code": "MA5-EQU-C-01",
+    "desc": "solves linear equations of up to 3 steps, limited to one algebraic fraction"
+   }
+  ],
+  "groups": [
+   {
+    "title": "Solve linear equations involving up to 3 steps",
+    "code": "MA_K_10_CG_EQA_LIN",
+    "items": [
+     {
+      "code": "ma_k_10_cp_eqa_lin_stg5_01",
+      "title": "Solve linear equations using algebraic techniques involving up to 3 steps"
+     },
+     {
+      "code": "ma_k_10_cp_eqa_lin_stg5_02",
+      "title": "Solve linear equations with pronumerals on both sides of the equation"
+     },
+     {
+      "code": "ma_k_10_cp_eqa_lin_stg5_03",
+      "title": "Solve linear equations involving grouping symbols"
+     },
+     {
+      "code": "ma_k_10_cp_eqa_lin_stg5_04",
+      "title": "Verify solutions using substitution"
+     }
+    ]
+   },
+   {
+    "title": "Solve linear equations involving one algebraic fraction",
+    "code": "MA_K_10_CG_EQA_ONE",
+    "items": [
+     {
+      "code": "ma_k_10_cp_eqa_one_stg5_01",
+      "title": "Solve linear equations involving one algebraic fraction using up to 3 steps"
+     }
+    ]
+   },
+   {
+    "title": "Solve linear equations arising from word problems and substitution into formulas",
+    "code": "MA_K_10_CG_EQA_FRO",
+    "items": [
+     {
+      "code": "ma_k_10_cp_eqa_fro_stg5_01",
+      "title": "Solve linear equations arising from substitution into formulas"
+     },
+     {
+      "code": "ma_k_10_cp_eqa_fro_stg5_02",
+      "title": "Represent word problems as linear equations, solve the equations and interpret the solutions in the context of the problem"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "codename": "fa0f9951b1",
+  "title": "Algebraic techniques A",
+  "outcomes": [
+   {
+    "code": "MA5-ALG-C-01",
+    "desc": "simplifies algebraic fractions with numerical denominators and expands algebraic expressions"
+   }
+  ],
+  "groups": [
+   {
+    "title": "Apply the 4 operations to simplify algebraic fractions with numerical denominators",
+    "code": "MA_K_10_CG_ALA_APT",
+    "items": [
+     {
+      "code": "ma_k_10_cp_ala_apt_stg5_01",
+      "title": "Simplify expressions that involve algebraic fractions with numerical denominators"
+     }
+    ]
+   },
+   {
+    "title": "Apply the distributive law to the expansion of algebraic expressions, and collect like terms where appropriate",
+    "code": "MA_K_10_CG_ALA_APD",
+    "items": [
+     {
+      "code": "ma_k_10_cp_ala_apd_stg5_01",
+      "title": "Expand algebraic expressions , including those with negative coefficients"
+     },
+     {
+      "code": "ma_k_10_cp_ala_apd_stg5_02",
+      "title": "Expand and simplify algebraic expressions by removing grouping symbols and collecting like terms where appropriate"
+     },
+     {
+      "code": "ma_k_10_cp_ala_apd_stg5_03",
+      "title": "Expand binomial products algebraically using the distributive law or consider areas of rectangles as a possible method of expansion"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "codename": "fa134ba697",
+  "title": "Data analysis C (Path)",
+  "outcomes": [
+   {
+    "code": "MA5-DAT-P-01",
+    "desc": "plans, conducts and reviews a statistical inquiry into a question of interest (Path: Stn, Adv)"
+   }
+  ],
+  "groups": [
+   {
+    "title": "Plan and conduct a statistical inquiry into a question of interest",
+    "code": "MA_K_10_CG_DAC_PCS",
+    "items": [
+     {
+      "code": "ma_k_10_cp_dac_pcs_stg5_01",
+      "title": "Design an aim and hypothesis based on a question of interest"
+     },
+     {
+      "code": "ma_k_10_cp_dac_pcs_stg5_02",
+      "title": "Apply ethical and efficient methods for gathering and organising data"
+     },
+     {
+      "code": "ma_k_10_cp_dac_pcs_stg5_03",
+      "title": "Produce a report containing multiple data visualisations that provide insights and information"
+     }
+    ]
+   },
+   {
+    "title": "Examine reports of studies in digital media and elsewhere for information on their planning and implementation",
+    "code": "MA_K_10_CG_DAC_ERS",
+    "items": [
+     {
+      "code": "ma_k_10_cp_dac_ers_stg5_01",
+      "title": "Examine and evaluate the appropriateness of sampling methods and sample size in reports with statements about a population and how they can affect the results of a survey"
+     },
+     {
+      "code": "ma_k_10_cp_dac_ers_stg5_02",
+      "title": "Critically review surveys, polls and media reports for accuracy and/or bias"
+     },
+     {
+      "code": "ma_k_10_cp_dac_ers_stg5_03",
+      "title": "Examine the use of statistics and the associated probabilities in shaping decisions made by governments and companies"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "codename": "fa222c8206",
+  "title": "Properties of geometrical figures B (Path)",
+  "outcomes": [
+   {
+    "code": "MA5-GEO-P-01",
+    "desc": "establishes conditions for congruent triangles and similar triangles and solves problems relating to properties of similar figures and plane shapes (Path: Ext)"
+   }
+  ],
+  "groups": [
+   {
+    "title": "Identify and explain congruence",
+    "code": "MA_K_10_CG_PRG_RUE",
+    "items": [
+     {
+      "code": "ma_k_10_cp_prg_rue_stg5_01",
+      "title": "Identify figures as congruent figures if translations , reflections and rotations can move one figure exactly on top of another"
+     },
+     {
+      "code": "ma_k_10_cp_prg_rue_stg5_02",
+      "title": "Match the sides and angles of 2 congruent polygons"
+     },
+     {
+      "code": "ma_k_10_cp_prg_rue_stg5_03",
+      "title": "Indicate 2 polygons are congruent using the symbol (≡) and name the vertices in matching order"
+     },
+     {
+      "code": "ma_k_10_cp_prg_rue_stg5_04",
+      "title": "Determine that having equal radii is the condition for 2 circles to be congruent"
+     }
+    ]
+   },
+   {
+    "title": "Develop and use the conditions for congruent triangles",
+    "code": "MA_K_10_CG_PRG_ITI",
+    "items": [
+     {
+      "code": "ma_k_10_cp_prg_iti_stg5_01",
+      "title": "Establish the 4 congruence tests for triangles (SSS, SAS, AAS and RHS)"
+     },
+     {
+      "code": "ma_k_10_cp_prg_iti_stg5_02",
+      "title": "Use the congruence tests to identify a pair of congruent triangles from a selection of 2 or more triangles"
+     }
+    ]
+   },
+   {
+    "title": "Develop and apply the minimum conditions for triangles to be similar",
+    "code": "MA_K_10_CG_PRG_MUM",
+    "items": [
+     {
+      "code": "ma_k_10_cp_prg_mum_stg5_01",
+      "title": "Examine the minimum conditions needed and establish the 4 tests for 2 triangles to be similar"
+     },
+     {
+      "code": "ma_k_10_cp_prg_mum_stg5_02",
+      "title": "Apply the minimum conditions needed and determine whether 2 triangles are similar using an appropriate test"
+     }
+    ]
+   },
+   {
+    "title": "Establish and apply properties of similar shapes and solids",
+    "code": "MA_K_10_CG_PRG_SHA",
+    "items": [
+     {
+      "code": "ma_k_10_cp_prg_sha_stg5_01",
+      "title": "Establish for 2 similar figures with similarity ratio a:b that their areas are in the ratio a^2:b^2 and their volumes are in the ratio a^3:b^3"
+     },
+     {
+      "code": "ma_k_10_cp_prg_sha_stg5_02",
+      "title": "Solve problems involving areas and volumes of similar shapes and solids"
+     }
+    ]
+   },
+   {
+    "title": "Apply logical reasoning to numerical problems involving plane shapes",
+    "code": "MA_K_10_CG_PRG_LMS",
+    "items": [
+     {
+      "code": "ma_k_10_cp_prg_lms_stg5_01",
+      "title": "Apply geometrical facts, properties and relationships to find the sizes of unknown sides and angles of plane shapes in diagrams, providing appropriate reasons"
+     },
+     {
+      "code": "ma_k_10_cp_prg_lms_stg5_02",
+      "title": "Define the exterior angle of a convex polygon"
+     },
+     {
+      "code": "ma_k_10_cp_prg_lms_stg5_03",
+      "title": "Establish the sum of the exterior angles of any convex polygon is 360° and verify this result"
+     },
+     {
+      "code": "ma_k_10_cp_prg_lms_stg5_04",
+      "title": "Apply the result for the sum of the interior angles of a triangle to find, by dissection, the sum of the interior angles of a polygon with more than 3 sides"
+     },
+     {
+      "code": "ma_k_10_cp_prg_lms_stg5_05",
+      "title": "Apply the results for the interior and exterior angles of polygons to solve problems involving polygons"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "codename": "fa24d5bd5b",
+  "title": "Indices B (Path)",
+  "outcomes": [
+   {
+    "code": "MA5-IND-P-01",
+    "desc": "applies the index laws to operate with algebraic expressions involving negative-integer indices (Path: Adv)"
+   }
+  ],
+  "groups": [
+   {
+    "title": "Apply index laws to algebraic expressions involving negative-integer indices",
+    "code": "MA_K_10_CG_INB_LAW",
+    "items": [
+     {
+      "code": "ma_k_10_cp_inb_law_stg5_01",
+      "title": "Apply index notation, patterns and index laws to establish a^-1=(1)/(a) , a^-2=(1)/(a^2) , a^-3=(1)/(a^3) and a^-n=(1)/(a^n)"
+     },
+     {
+      "code": "ma_k_10_cp_inb_law_stg5_02",
+      "title": "Represent expressions involving negative- integer indices as expressions involving positive-integer indices and vice versa"
+     },
+     {
+      "code": "ma_k_10_cp_inb_law_stg5_03",
+      "title": "Apply the index laws to simplify algebraic products and quotients involving negative-integer indices"
+     },
+     {
+      "code": "ma_k_10_cp_inb_law_stg5_04",
+      "title": "Describe and use x^-1 as the reciprocal of x and generalise this relationship to expressions of the form a^b-1"
+     },
+     {
+      "code": "ma_k_10_cp_inb_law_stg5_05",
+      "title": "Use knowledge of the reciprocal to simplify expressions of the form a^b-n"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "codename": "fa381c0ce0",
+  "title": "Trigonometry C (Path)",
+  "outcomes": [
+   {
+    "code": "MA5-TRG-P-01",
+    "desc": "applies Pythagoras’ theorem and trigonometry to solve 3-dimensional problems and applies the sine, cosine and area rules to solve 2-dimensional problems, including bearings (Path: Stn, Adv)"
+   }
+  ],
+  "groups": [
+   {
+    "title": "Solve 3-dimensional problems involving right-angled triangles",
+    "code": "MA_K_10_CG_TRC_SDI",
+    "items": [
+     {
+      "code": "ma_k_10_cp_trc_sdi_stg5_01",
+      "title": "Apply Pythagoras’ theorem to solve problems involving the lengths of the edges and diagonals of rectangular prisms and other 3-dimensional objects"
+     },
+     {
+      "code": "ma_k_10_cp_trc_sdi_stg5_02",
+      "title": "Apply trigonometry to solve problems involving right-angled triangles in 3 dimensions, including using bearings and angles of elevation and depression"
+     }
+    ]
+   },
+   {
+    "title": "Apply the sine, cosine and area rules to any triangle and solve related problems",
+    "code": "MA_K_10_CG_TRC_SIE",
+    "items": [
+     {
+      "code": "ma_k_10_cp_trc_sie_stg5_01",
+      "title": "Use graphing applications to verify the sine rule (a)/(sin⁡A)=(b)/(sin⁡B)=(c)/(sin⁡C) and that the ratios of a side to the sine of the opposite angle is a constant"
+     },
+     {
+      "code": "ma_k_10_cp_trc_sie_stg5_02",
+      "title": "Apply the sine rule in a given triangle ABC to find the value of an unknown side"
+     },
+     {
+      "code": "ma_k_10_cp_trc_sie_stg5_03",
+      "title": "Apply the sine rule in a given triangle ABC to find the value of an unknown angle (ambiguous case excluded): (sin⁡A)/(a)=(sin⁡B)/(b)=(sin⁡C)/(c)"
+     },
+     {
+      "code": "ma_k_10_cp_trc_sie_stg5_04",
+      "title": "Use graphing applications to verify the cosine rule c^2=a^2+b^2-2abcos⁡C ."
+     },
+     {
+      "code": "ma_k_10_cp_trc_sie_stg5_05",
+      "title": "Apply the cosine rule to find the unknown sides for a given triangle ABC ."
+     },
+     {
+      "code": "ma_k_10_cp_trc_sie_stg5_06",
+      "title": "Rearrange the formula to deduce that cos⁡C=(a^2+ b^2- c^2)/(2ab) and use this to find an unknown angle"
+     },
+     {
+      "code": "ma_k_10_cp_trc_sie_stg5_07",
+      "title": "Use graphing applications to verify the area rule A=(1)/(2)absin⁡C ."
+     },
+     {
+      "code": "ma_k_10_cp_trc_sie_stg5_08",
+      "title": "Apply the formula A=(1)/(2)absin⁡C , where a and b are the sides that form angle C to find the area of a given triangle ABC"
+     },
+     {
+      "code": "ma_k_10_cp_trc_sie_stg5_09",
+      "title": "Solve problems involving finding unknown angles or sides in triangles (excluding right-angled triangles) by selecting and applying the appropriate rule"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "codename": "fa45bd1262",
+  "title": "Probability B (Path)",
+  "outcomes": [
+   {
+    "code": "MA5-PRO-P-01",
+    "desc": "solves problems involving Venn diagrams, 2-way tables and conditional probability (Path: Adv)"
+   }
+  ],
+  "groups": [
+   {
+    "title": "Solve problems involving Venn diagrams and 2-way tables",
+    "code": "MA_K_10_CG_POB_SPI",
+    "items": [
+     {
+      "code": "ma_k_10_cp_pob_spi_stg5_01",
+      "title": "Represent and interpret data in Venn diagrams for mutually exclusive and non-mutually exclusive events"
+     },
+     {
+      "code": "ma_k_10_cp_pob_spi_stg5_02",
+      "title": "Construct Venn diagrams to represent all possible combinations of 2 attributes from given or collected data"
+     },
+     {
+      "code": "ma_k_10_cp_pob_spi_stg5_03",
+      "title": "Interpret data in 2-way tables to represent relationships between attributes"
+     },
+     {
+      "code": "ma_k_10_cp_pob_spi_stg5_04",
+      "title": "Construct 2-way tables to represent the relationships between attributes"
+     },
+     {
+      "code": "ma_k_10_cp_pob_spi_stg5_05",
+      "title": "Convert between representations of the relationships between 2 attributes in Venn diagrams and 2-way tables"
+     },
+     {
+      "code": "ma_k_10_cp_pob_spi_stg5_06",
+      "title": "Define a set as a collection of distinct objects"
+     },
+     {
+      "code": "ma_k_10_cp_pob_spi_stg5_07",
+      "title": "Use Venn diagrams, set language and notation for events, including A‾ (or A^' or A^c ) for the complement of an event A , A∩B for ' A and B ' (the intersection of events A and B ) and A∪B for ' A or B ' (the union of events A and B ) and recognise mutually exclusive events"
+     }
+    ]
+   },
+   {
+    "title": "Use the language, 'if … then', 'given', 'of' and 'knowing that', to examine conditional statements and identify common mistakes in interpreting the language",
+    "code": "MA_K_10_CG_POB_VDW",
+    "items": [
+     {
+      "code": "ma_k_10_cp_pob_vdw_stg5_01",
+      "title": "Calculate the probabilities of events where a condition restricts the sample space"
+     },
+     {
+      "code": "ma_k_10_cp_pob_vdw_stg5_02",
+      "title": "Describe the effect of a given condition on the sample space"
+     },
+     {
+      "code": "ma_k_10_cp_pob_vdw_stg5_03",
+      "title": "Identify conditional statements used in descriptions of chance situations"
+     },
+     {
+      "code": "ma_k_10_cp_pob_vdw_stg5_04",
+      "title": "Explain the validity of conditional statements when describing chance situations, referring to dependent and independent events"
+     },
+     {
+      "code": "ma_k_10_cp_pob_vdw_stg5_05",
+      "title": "Identify and explain common misconceptions relating to chance experiments"
+     }
+    ]
+   },
+   {
+    "title": "Describe mutually and non-mutually exclusive events using specific language and calculate related probabilities",
+    "code": "MA_K_10_CG_POB_ULT",
+    "items": [
+     {
+      "code": "ma_k_10_cp_pob_ult_stg5_01",
+      "title": "Explain the difference between mutually exclusive and non-mutually exclusive events"
+     },
+     {
+      "code": "ma_k_10_cp_pob_ult_stg5_02",
+      "title": "Describe compound events using the terms inclusive or and exclusive or"
+     },
+     {
+      "code": "ma_k_10_cp_pob_ult_stg5_03",
+      "title": "Describe non-mutually exclusive events using the terminology and , inclusive or and exclusive or"
+     },
+     {
+      "code": "ma_k_10_cp_pob_ult_stg5_04",
+      "title": "Describe events using the terms at least , at most , not and and"
+     },
+     {
+      "code": "ma_k_10_cp_pob_ult_stg5_05",
+      "title": "Calculate the probability of compound events using strategies including Venn diagrams and 2-way tables"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "codename": "fa4ba33ef2",
+  "title": "Functions and other graphs (Path)",
+  "outcomes": [
+   {
+    "code": "MA5-FNC-P-01",
+    "desc": "uses function notation to describe and graph functions of one variable and graphs inequalities in one and 2 variables (Path: Adv)"
+   }
+  ],
+  "groups": [
+   {
+    "title": "Define relations and functions, and use function notation",
+    "code": "MA_K_10_CG_FUN_INE",
+    "items": [
+     {
+      "code": "ma_k_10_cp_fun_ine_stg5_01",
+      "title": "Define a relation over 2 sets as an association between the elements of one set to the elements of another set"
+     },
+     {
+      "code": "ma_k_10_cp_fun_ine_stg5_02",
+      "title": "Notate relations as a set of ordered pairs x,y of real numbers"
+     },
+     {
+      "code": "ma_k_10_cp_fun_ine_stg5_03",
+      "title": "Define a function as a relation over 2 sets where each element of the first set is associated with exactly one element in the second set"
+     },
+     {
+      "code": "ma_k_10_cp_fun_ine_stg5_04",
+      "title": "Apply the vertical line test on a graph to decide whether it represents a function"
+     },
+     {
+      "code": "ma_k_10_cp_fun_ine_stg5_05",
+      "title": "Use the notation fx when expressing a function"
+     },
+     {
+      "code": "ma_k_10_cp_fun_ine_stg5_06",
+      "title": "Use the notation fc to determine the value of fx when x=c"
+     }
+    ]
+   },
+   {
+    "title": "Find the domain and range of a function and graph functions",
+    "code": "MA_K_10_CG_FUN_FDR",
+    "items": [
+     {
+      "code": "ma_k_10_cp_fun_fdr_stg5_01",
+      "title": "Define the domain as the set of all allowable values of x"
+     },
+     {
+      "code": "ma_k_10_cp_fun_fdr_stg5_02",
+      "title": "Define the range as the set of possible y-values as x varies over the domain of the function"
+     },
+     {
+      "code": "ma_k_10_cp_fun_fdr_stg5_03",
+      "title": "Determine and describe the domain and range for a variety of functions"
+     },
+     {
+      "code": "ma_k_10_cp_fun_fdr_stg5_04",
+      "title": "Use graphing applications to graph and compare functions of the form y=fx, y=fx+c, y=f(x-b), y=kfx and y=fax, and describe their transformations"
+     }
+    ]
+   },
+   {
+    "title": "Graph regions corresponding to linear inequalities in one and 2 variables",
+    "code": "MA_K_10_CG_FUN_REG",
+    "items": [
+     {
+      "code": "ma_k_10_cp_fun_reg_stg5_01",
+      "title": "Graph linear inequalities of the form ax+by>c , testing whether the points satisfy the given inequality and shading appropriate regions"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "codename": "fa528f5a54",
+  "title": "Linear relationships B",
+  "outcomes": [
+   {
+    "code": "MA5-LIN-C-02",
+    "desc": "graphs and interprets linear relationships using the gradient/slope-intercept form"
+   }
+  ],
+  "groups": [
+   {
+    "title": "Examine the gradient/slope-intercept form",
+    "code": "MA_K_10_CG_LIB_GRI",
+    "items": [
+     {
+      "code": "ma_k_10_cp_lib_gri_stg5_01",
+      "title": "Interpret the coefficient of x( m) as the gradient/slope, and the constant ( c) as the y-intercept for equations of the form y=mx+c"
+     },
+     {
+      "code": "ma_k_10_cp_lib_gri_stg5_02",
+      "title": "Find the equation of a straight line in the form y=mx+c , given the gradient/slope and the y -intercept of the line"
+     },
+     {
+      "code": "ma_k_10_cp_lib_gri_stg5_03",
+      "title": "Graph equations of the form y=mx+c by using the gradient and the y-intercept"
+     },
+     {
+      "code": "ma_k_10_cp_lib_gri_stg5_04",
+      "title": "Determine the gradient and y -intercept of a straight line from its graph and apply these values to determine the equation of the line"
+     },
+     {
+      "code": "ma_k_10_cp_lib_gri_stg5_05",
+      "title": "Explain the effect of increasing or decreasing the gradient with or without digital tools"
+     },
+     {
+      "code": "ma_k_10_cp_lib_gri_stg5_06",
+      "title": "Recognise and describe linear relationships in real-life contexts"
+     }
+    ]
+   },
+   {
+    "title": "Find the equations of parallel and perpendicular lines",
+    "code": "MA_K_10_CG_LIB_PAR",
+    "items": [
+     {
+      "code": "ma_k_10_cp_lib_par_stg5_01",
+      "title": "Explain that 2 straight lines are perpendicular if the product of their gradients is −1"
+     },
+     {
+      "code": "ma_k_10_cp_lib_par_stg5_02",
+      "title": "Find the equation of a straight line that is parallel or perpendicular to another given line by applying y=mx+c"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "codename": "fa54356e3c",
+  "title": "Numbers of any magnitude",
+  "outcomes": [
+   {
+    "code": "MA5-MAG-C-01",
+    "desc": "solves measurement problems by using scientific notation to represent numbers and rounding to a given number of significant figures"
+   }
+  ],
+  "groups": [
+   {
+    "title": "Identify and describe very small and very large measurements",
+    "code": "MA_K_10_CG_NAM_IDE",
+    "items": [
+     {
+      "code": "ma_k_10_cp_nam_ide_stg5_01",
+      "title": "Identify and describe the meaning of common prefixes, such as milli , centi and kilo"
+     },
+     {
+      "code": "ma_k_10_cp_nam_ide_stg5_02",
+      "title": "Establish the meaning of prefixes for very small or very large measurement units"
+     }
+    ]
+   },
+   {
+    "title": "Find absolute and percentage error",
+    "code": "MA_K_10_CG_NAM_ERR",
+    "items": [
+     {
+      "code": "ma_k_10_cp_nam_err_stg5_01",
+      "title": "Determine the precision of a measuring instrument by finding the smallest division on the instrument"
+     },
+     {
+      "code": "ma_k_10_cp_nam_err_stg5_02",
+      "title": "Find the absolute error of measuring instruments ( absolute error=(1)/(2)×precision )"
+     },
+     {
+      "code": "ma_k_10_cp_nam_err_stg5_03",
+      "title": "Calculate the percentage error of a given measurement by applying the formula: percentage error=(absolute error)/(measurement)×100%"
+     }
+    ]
+   },
+   {
+    "title": "Estimate and round numbers to a specified degree of accuracy",
+    "code": "MA_K_10_CG_NAM_ROU",
+    "items": [
+     {
+      "code": "ma_k_10_cp_nam_rou_stg5_01",
+      "title": "Apply the language of estimation appropriately, including the terms rounding , approximate and level of accuracy"
+     },
+     {
+      "code": "ma_k_10_cp_nam_rou_stg5_02",
+      "title": "Round numbers to a specified number of significant figures"
+     },
+     {
+      "code": "ma_k_10_cp_nam_rou_stg5_03",
+      "title": "Examine the effect that truncating or rounding during calculations has on the accuracy of the results"
+     }
+    ]
+   },
+   {
+    "title": "Express numbers in scientific notation",
+    "code": "MA_K_10_CG_NAM_SCI",
+    "items": [
+     {
+      "code": "ma_k_10_cp_nam_sci_stg5_01",
+      "title": "Recognise the need for notation to express very large or very small numbers"
+     },
+     {
+      "code": "ma_k_10_cp_nam_sci_stg5_02",
+      "title": "Represent numbers using scientific notation in practical contexts"
+     },
+     {
+      "code": "ma_k_10_cp_nam_sci_stg5_03",
+      "title": "Order numbers expressed in scientific notation"
+     },
+     {
+      "code": "ma_k_10_cp_nam_sci_stg5_04",
+      "title": "Represent numbers expressed in scientific notation as a decimal"
+     },
+     {
+      "code": "ma_k_10_cp_nam_sci_stg5_05",
+      "title": "Estimate the value of calculations involving scientific notation by applying knowledge of index laws"
+     },
+     {
+      "code": "ma_k_10_cp_nam_sci_stg5_06",
+      "title": "Solve problems with calculations involving scientific notation using digital tools"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "codename": "fa587a4c87",
+  "title": "Equations C (Path)",
+  "outcomes": [
+   {
+    "code": "MA5-EQU-P-02",
+    "desc": "solves linear equations of more than 3 steps, monic and non-monic quadratic equations, and linear simultaneous equations (Path: Adv)"
+   }
+  ],
+  "groups": [
+   {
+    "title": "Solve linear equations involving algebraic fractions and equations of more than 3 steps",
+    "code": "MA_K_10_CG_EQC_VOL",
+    "items": [
+     {
+      "code": "ma_k_10_cp_eqc_vol_stg5_01",
+      "title": "Solve linear equations involving more than 3 steps"
+     },
+     {
+      "code": "ma_k_10_cp_eqc_vol_stg5_02",
+      "title": "Solve equations that involve 2 or more fractions"
+     }
+    ]
+   },
+   {
+    "title": "Rearrange literal equations",
+    "code": "MA_K_10_CG_EQC_TIO",
+    "items": [
+     {
+      "code": "ma_k_10_cp_eqc_tio_stg5_01",
+      "title": "Change the subject of a formula"
+     }
+    ]
+   },
+   {
+    "title": "Solve quadratic equations using a variety of methods",
+    "code": "MA_K_10_CG_EQC_DRA",
+    "items": [
+     {
+      "code": "ma_k_10_cp_eqc_dra_stg5_01",
+      "title": "Solve equations of the form ax^2+bx+c=0 by factorisation and by completing the square"
+     },
+     {
+      "code": "ma_k_10_cp_eqc_dra_stg5_02",
+      "title": "Apply the quadratic formula x=(-b±√(b^2 - 4ac))/(2a) to solve quadratic equations"
+     },
+     {
+      "code": "ma_k_10_cp_eqc_dra_stg5_03",
+      "title": "Apply the most appropriate method to solve a variety of quadratic equations"
+     },
+     {
+      "code": "ma_k_10_cp_eqc_dra_stg5_04",
+      "title": "Use substitution to verify solutions to quadratic equations"
+     },
+     {
+      "code": "ma_k_10_cp_eqc_dra_stg5_05",
+      "title": "Identify whether a given quadratic equation has real solutions, and if there are real solutions, whether or not they are equal"
+     },
+     {
+      "code": "ma_k_10_cp_eqc_dra_stg5_06",
+      "title": "Solve quadratic equations resulting from substitution into formulas in various contexts"
+     },
+     {
+      "code": "ma_k_10_cp_eqc_dra_stg5_07",
+      "title": "Model and solve word problems using quadratic equations in various contexts"
+     },
+     {
+      "code": "ma_k_10_cp_eqc_dra_stg5_08",
+      "title": "Solve equations that are reducible to quadratics"
+     }
+    ]
+   },
+   {
+    "title": "Solve linear simultaneous equations, both algebraically and graphically",
+    "code": "MA_K_10_CG_EQC_MUA",
+    "items": [
+     {
+      "code": "ma_k_10_cp_eqc_mua_stg5_01",
+      "title": "Solve linear simultaneous equations by finding the point of intersection of their graphs"
+     },
+     {
+      "code": "ma_k_10_cp_eqc_mua_stg5_02",
+      "title": "Solve linear simultaneous equations using algebraic techniques including substitution and elimination methods"
+     },
+     {
+      "code": "ma_k_10_cp_eqc_mua_stg5_03",
+      "title": "Model and solve word problems using simultaneous equations and interpret their solutions"
+     },
+     {
+      "code": "ma_k_10_cp_eqc_mua_stg5_04",
+      "title": "Describe an identity as an equation that is true for all values of the pronumeral and relate the identity to coincident lines"
+     },
+     {
+      "code": "ma_k_10_cp_eqc_mua_stg5_05",
+      "title": "Describe a contradiction as an equation that has no solutions and relate the contradiction to parallel lines"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "codename": "fa632cab9d",
+  "title": "Trigonometry D (Path)",
+  "outcomes": [
+   {
+    "code": "MA5-TRG-P-02",
+    "desc": "establishes and applies the properties of trigonometric functions and finds solutions to trigonometric equations (Path: Adv)"
+   }
+  ],
+  "groups": [
+   {
+    "title": "Use the unit circle to define trigonometric functions and represent them graphically",
+    "code": "MA_K_10_CG_TRD_UTU",
+    "items": [
+     {
+      "code": "ma_k_10_cp_trd_utu_stg5_01",
+      "title": "Redefine the sine and cosine ratios in terms of the unit circle"
+     },
+     {
+      "code": "ma_k_10_cp_trd_utu_stg5_02",
+      "title": "Verify that the tangent ratio can be expressed as a ratio of the sine and cosine ratios"
+     },
+     {
+      "code": "ma_k_10_cp_trd_utu_stg5_03",
+      "title": "Use graphing applications to examine the sine, cosine and tangent ratios for (at least) 0^°≤x≤360^° , and graph the results"
+     },
+     {
+      "code": "ma_k_10_cp_trd_utu_stg5_04",
+      "title": "Use graphing applications to examine graphs of the sine, cosine and tangent functions for angles of any magnitude , including negative angles"
+     },
+     {
+      "code": "ma_k_10_cp_trd_utu_stg5_05",
+      "title": "Use the unit circle or graphs of trigonometric functions to establish and apply the relationships sin⁡A=sin⁡180°-A , cos⁡A=-cos⁡180°-A , and tan⁡A=-tan⁡180°-A for obtuse angles when 0°≤A≤90°"
+     },
+     {
+      "code": "ma_k_10_cp_trd_utu_stg5_06",
+      "title": "Establish and apply the relationship m=tan⁡θ, where m is the gradient of the line and θ is the angle of inclination of a line with the x -axis on the Cartesian plane"
+     }
+    ]
+   },
+   {
+    "title": "Solve trigonometric equations using exact values and the relationships between supplementary and complementary angles",
+    "code": "MA_K_10_CG_TRD_SOL",
+    "items": [
+     {
+      "code": "ma_k_10_cp_trd_sol_stg5_01",
+      "title": "Derive and apply the exact sine, cosine and tangent ratios for angles of 30° , 45° and 60°"
+     },
+     {
+      "code": "ma_k_10_cp_trd_sol_stg5_02",
+      "title": "Verify and use the relationships between the sine and cosine ratios of complementary angles in right-angled triangles: sin⁡A=cos⁡(90°-A) and cos⁡A=sin⁡90°-A"
+     },
+     {
+      "code": "ma_k_10_cp_trd_sol_stg5_03",
+      "title": "Find the possible acute and/or obtuse angles , given a trigonometric ratio"
+     },
+     {
+      "code": "ma_k_10_cp_trd_sol_stg5_04",
+      "title": "Apply the sine rule and area rule to find angles involving the ambiguous case"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "codename": "fa633cd425",
+  "title": "Non-linear relationships C (Path)",
+  "outcomes": [
+   {
+    "code": "MA5-NLI-P-01",
+    "desc": "interprets and compares non-linear relationships and their transformations, both algebraically and graphically (Path: Adv)"
+   }
+  ],
+  "groups": [
+   {
+    "title": "Graph parabolas and describe their features and transformations",
+    "code": "MA_K_10_CG_NLC_PAR",
+    "items": [
+     {
+      "code": "ma_k_10_cp_nlc_par_stg5_01",
+      "title": "Use graphing applications to compare parabolas of the form y=kx^2, y=kx^2+c, y=kx-b^2 and y=kx-b^2+c, and describe their features and transformations"
+     },
+     {
+      "code": "ma_k_10_cp_nlc_par_stg5_02",
+      "title": "Find x- and y-intercepts algebraically, where appropriate, for the graph of y=ax^2+bx+c, given a,b and c"
+     },
+     {
+      "code": "ma_k_10_cp_nlc_par_stg5_03",
+      "title": "Determine the equation of the axis of symmetry of a parabola using either the formula x=-(b)/(2a) or the midpoint of the x-intercepts"
+     },
+     {
+      "code": "ma_k_10_cp_nlc_par_stg5_04",
+      "title": "Find the coordinates of a parabola’s vertex using a variety of methods"
+     },
+     {
+      "code": "ma_k_10_cp_nlc_par_stg5_05",
+      "title": "Graph quadratic relationships of the form y=ax^2+bx+c by identifying and applying features of parabolas and their equations without graphing software"
+     }
+    ]
+   },
+   {
+    "title": "Graph exponentials and describe their features and transformations",
+    "code": "MA_K_10_CG_NLC_EDT",
+    "items": [
+     {
+      "code": "ma_k_10_cp_nlc_edt_stg5_01",
+      "title": "Use graphing applications to graph exponential relationships of the form y= ka^x+c and y=ka^-x+c for integer values of k, a and c (where a>0 and a≠1), and compare and describe any relevant features"
+     }
+    ]
+   },
+   {
+    "title": "Graph hyperbolas and describe their features and transformations",
+    "code": "MA_K_10_CG_NLC_HYP",
+    "items": [
+     {
+      "code": "ma_k_10_cp_nlc_hyp_stg5_01",
+      "title": "Use graphing applications to graph, compare and describe hyperbolic relationships of the form y=(k)/(x) for integer values of k"
+     },
+     {
+      "code": "ma_k_10_cp_nlc_hyp_stg5_02",
+      "title": "Use graphing applications to graph and describe a variety of hyperbolas, including where the equation is given in the form y=(k)/(x)+c or y=(k)/(x - b) for integer values of k, b and c"
+     }
+    ]
+   },
+   {
+    "title": "Graph circles and describe their features and transformations",
+    "code": "MA_K_10_CG_NLC_CIR",
+    "items": [
+     {
+      "code": "ma_k_10_cp_nlc_cir_stg5_01",
+      "title": "Derive the equation of a circle x^2+y^2=r^2 with centre 0, 0 and radius r using the distance formula"
+     },
+     {
+      "code": "ma_k_10_cp_nlc_cir_stg5_02",
+      "title": "Identify and describe equations that represent circles with centre at the origin and radius of the circle r"
+     },
+     {
+      "code": "ma_k_10_cp_nlc_cir_stg5_03",
+      "title": "Graph circles of the form x^2+y^2=r^2, where r is the radius of the circle using graphing applications"
+     },
+     {
+      "code": "ma_k_10_cp_nlc_cir_stg5_04",
+      "title": "Establish the equation of the circle with centre a,b and radius r, and graph equations of the form x-a^2+y-b^2=r^2"
+     },
+     {
+      "code": "ma_k_10_cp_nlc_cir_stg5_05",
+      "title": "Find the centre and radius of a circle with the equation in the form x^2+y^2+ax+by+c=0 by completing the square"
+     }
+    ]
+   },
+   {
+    "title": "Distinguish between different types of graphs by examining their algebraic and graphical representations and solve problems",
+    "code": "MA_K_10_CG_NLC_BEG",
+    "items": [
+     {
+      "code": "ma_k_10_cp_nlc_beg_stg5_01",
+      "title": "Identify and describe features of different types of graphs based on their equations"
+     },
+     {
+      "code": "ma_k_10_cp_nlc_beg_stg5_02",
+      "title": "Identify a possible equation from a graph and verify using graphing applications"
+     },
+     {
+      "code": "ma_k_10_cp_nlc_beg_stg5_03",
+      "title": "Find points where a line intersects with a parabola , hyperbola or circle , both graphically and algebraically"
+     }
+    ]
+   },
+   {
+    "title": "Graph and compare polynomial curves and describe their features and transformations",
+    "code": "MA_K_10_CG_NLC_CPA",
+    "items": [
+     {
+      "code": "ma_k_10_cp_nlc_cpa_stg5_01",
+      "title": "Use graphing applications to graph and compare features of cubic equations of the form y=ax^3+c, where a and c are integers"
+     },
+     {
+      "code": "ma_k_10_cp_nlc_cpa_stg5_02",
+      "title": "Use graphing applications to graph a variety of equations of the form y=kx^n, where n is an integer and n≥2, and describe the effect on the shape of the curve where n is an odd or an even number"
+     },
+     {
+      "code": "ma_k_10_cp_nlc_cpa_stg5_03",
+      "title": "Use graphing applications to graph curves of the form y=kx^n+c and y=kx-b^n where n is an integer and n≥2, and describe the transformations from y=kx^n"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "codename": "fa6d9fa8bc",
+  "title": "Properties of geometrical figures A",
+  "outcomes": [
+   {
+    "code": "MA5-GEO-C-01",
+    "desc": "identifies and applies the properties of similar figures and scale drawings to solve problems"
+   }
+  ],
+  "groups": [
+   {
+    "title": "Identify and describe the properties of similar figures",
+    "code": "MA_K_10_CG_PGF_IDP",
+    "items": [
+     {
+      "code": "ma_k_10_cp_pgf_idp_stg5_01",
+      "title": "Describe similar figures as having the same shape but not necessarily the same size"
+     },
+     {
+      "code": "ma_k_10_cp_pgf_idp_stg5_02",
+      "title": "Verify and explain that in similar polygons , the corresponding angles are equal and the corresponding side lengths are in the same proportion"
+     },
+     {
+      "code": "ma_k_10_cp_pgf_idp_stg5_03",
+      "title": "Name the vertices in matching order when using the similar symbol ( ~) in a similarity statement"
+     },
+     {
+      "code": "ma_k_10_cp_pgf_idp_stg5_04",
+      "title": "Match the corresponding sides and angles of similar polygons"
+     }
+    ]
+   },
+   {
+    "title": "Solve problems using ratio and scale factors in similar figures",
+    "code": "MA_K_10_CG_PGF_SFS",
+    "items": [
+     {
+      "code": "ma_k_10_cp_pgf_sfs_stg5_01",
+      "title": "Apply an appropriate scale to enlarge or reduce a diagram"
+     },
+     {
+      "code": "ma_k_10_cp_pgf_sfs_stg5_02",
+      "title": "Determine the scale factor for pairs of similar polygons and circles"
+     },
+     {
+      "code": "ma_k_10_cp_pgf_sfs_stg5_03",
+      "title": "Apply knowledge of scale factor to find unknown sides in similar polygons"
+     },
+     {
+      "code": "ma_k_10_cp_pgf_sfs_stg5_04",
+      "title": "Solve problems involving unknown lengths and scale factors of similar figures and related practical problems"
+     },
+     {
+      "code": "ma_k_10_cp_pgf_sfs_stg5_05",
+      "title": "Solve problems involving scale drawings, with or without digital tools"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "codename": "fa6eb2f57b",
+  "title": "Circle geometry (Path)",
+  "outcomes": [
+   {
+    "code": "MA5-CIR-P-01",
+    "desc": "applies deductive reasoning to prove circle theorems and solve related problems (Path: Ext)"
+   }
+  ],
+  "groups": [
+   {
+    "title": "Prove and apply angle and chord properties of circles",
+    "code": "MA_K_10_CG_CIR_PAT",
+    "items": [
+     {
+      "code": "ma_k_10_cp_cir_pat_stg5_01",
+      "title": "Apply terminology associated with angles in circles"
+     },
+     {
+      "code": "ma_k_10_cp_cir_pat_stg5_02",
+      "title": "Identify the arc on which an angle at the centre or circumference stands"
+     },
+     {
+      "code": "ma_k_10_cp_cir_pat_stg5_03",
+      "title": "Demonstrate that at any point on a circle there is a unique tangent to the circle, and that this tangent is perpendicular to the radius at the point of contact"
+     },
+     {
+      "code": "ma_k_10_cp_cir_pat_stg5_04",
+      "title": "Prove chord properties of circles"
+     },
+     {
+      "code": "ma_k_10_cp_cir_pat_stg5_05",
+      "title": "Prove angle properties of circles"
+     },
+     {
+      "code": "ma_k_10_cp_cir_pat_stg5_06",
+      "title": "Apply chord and angle properties of circles to find unknown angles and lengths in diagrams"
+     }
+    ]
+   },
+   {
+    "title": "Prove and apply tangent and secant properties of circles",
+    "code": "MA_K_10_CG_CIR_SEC",
+    "items": [
+     {
+      "code": "ma_k_10_cp_cir_sec_stg5_01",
+      "title": "Prove tangent and secant properties of circles"
+     },
+     {
+      "code": "ma_k_10_cp_cir_sec_stg5_02",
+      "title": "Apply tangent and secant properties of circles to find unknown angles and lengths in diagrams"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "codename": "fa7092943a",
+  "title": "Volume B (Path)",
+  "outcomes": [
+   {
+    "code": "MA5-VOL-P-01",
+    "desc": "applies knowledge of the volume of right pyramids, cones and spheres to solve problems involving related composite solids (Path: Stn, Adv)"
+   }
+  ],
+  "groups": [
+   {
+    "title": "Solve problems involving volumes",
+    "code": "MA_K_10_CG_VOLB_UME",
+    "items": [
+     {
+      "code": "ma_k_10_cp_volb_ume_stg5_01",
+      "title": "Find the volume of right pyramids and right cones by using an appropriate formula: volume of pyramid or cone V=(1)/(3)Ah , where A is the base area and h is the perpendicular height"
+     },
+     {
+      "code": "ma_k_10_cp_volb_ume_stg5_02",
+      "title": "Find the volume of spheres by using an appropriate formula: volume of sphere V=(4)/(3)πr^3 , where r is the length of the radius"
+     },
+     {
+      "code": "ma_k_10_cp_volb_ume_stg5_03",
+      "title": "Apply knowledge of right pyramids, right cones and hemispheres to solve problems involving composite solids"
+     },
+     {
+      "code": "ma_k_10_cp_volb_ume_stg5_04",
+      "title": "Solve practical problems related to the volumes and capacities of solids including right pyramids, right cones and spheres"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "codename": "fa7879a3d5",
+  "title": "Algebraic techniques C (Path)",
+  "outcomes": [
+   {
+    "code": "MA5-ALG-P-02",
+    "desc": "selects and applies appropriate algebraic techniques to operate with algebraic fractions, and expands, factorises and simplifies algebraic expressions (Path: Adv)"
+   }
+  ],
+  "groups": [
+   {
+    "title": "Operate with algebraic fractions involving binomial numerators and numerical denominators",
+    "code": "MA_K_10_CG_ATC_OPE",
+    "items": [
+     {
+      "code": "ma_k_10_cp_atc_ope_stg5_01",
+      "title": "Add and subtract algebraic fractions with binomial numerators and numerical denominators"
+     }
+    ]
+   },
+   {
+    "title": "Expand, factorise and simplify algebraic expressions including special products",
+    "code": "MA_K_10_CG_ATC_FAO",
+    "items": [
+     {
+      "code": "ma_k_10_cp_atc_fao_stg5_01",
+      "title": "Prove and apply these special products a-ba+b=a^2-b^2 , a+b^2=a^2+2ab+b^2 , a-b^2=a^2-2ab+b^2"
+     },
+     {
+      "code": "ma_k_10_cp_atc_fao_stg5_02",
+      "title": "Expand and simplify a variety of algebraic expressions including binomial products and the special products"
+     },
+     {
+      "code": "ma_k_10_cp_atc_fao_stg5_03",
+      "title": "Factorise algebraic expressions involving the special products and strategies, including common factors , grouping in pairs for 4-term expressions and quadratic trinomials ( monic and non-monic)"
+     },
+     {
+      "code": "ma_k_10_cp_atc_fao_stg5_04",
+      "title": "Simplify algebraic expressions involving algebraic fractions using factorisation"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "codename": "fa7f703ea7",
+  "title": "Linear relationships A",
+  "outcomes": [
+   {
+    "code": "MA5-LIN-C-01",
+    "desc": "determines the midpoint, gradient and length of an interval, and graphs linear relationships, with and without digital tools"
+   }
+  ],
+  "groups": [
+   {
+    "title": "Find the midpoint and gradient of a line segment (interval) on the Cartesian plane",
+    "code": "MA_K_10_CG_LIA_MID",
+    "items": [
+     {
+      "code": "ma_k_10_cp_lia_mid_stg5_01",
+      "title": "Plot and join 2 points to form an interval on the Cartesian plane and use the interval as the hypotenuse of a right-angled triangle"
+     },
+     {
+      "code": "ma_k_10_cp_lia_mid_stg5_02",
+      "title": "Apply the relationship gradient m=(rise)/(run) to find the gradient/slope of the interval joining the 2 points"
+     },
+     {
+      "code": "ma_k_10_cp_lia_mid_stg5_03",
+      "title": "Distinguish between intervals with positive and negative gradients from a diagram"
+     },
+     {
+      "code": "ma_k_10_cp_lia_mid_stg5_04",
+      "title": "Explain why horizontal intervals have a gradient of 0 and vertical intervals have undefined gradients using the gradient relationship"
+     },
+     {
+      "code": "ma_k_10_cp_lia_mid_stg5_05",
+      "title": "Determine the midpoint of horizontal and vertical intervals on the Cartesian plane"
+     },
+     {
+      "code": "ma_k_10_cp_lia_mid_stg5_06",
+      "title": "Apply the process for calculating the mean to find the midpoint, M of the interval joining 2 points on the Cartesian plane"
+     },
+     {
+      "code": "ma_k_10_cp_lia_mid_stg5_07",
+      "title": "Use graphing applications to find the midpoint and gradient/slope of an interval"
+     }
+    ]
+   },
+   {
+    "title": "Find the distance between 2 points located on the Cartesian plane",
+    "code": "MA_K_10_CG_LIA_BET",
+    "items": [
+     {
+      "code": "ma_k_10_cp_lia_bet_stg5_01",
+      "title": "Use the interval between 2 points as the hypotenuse of a right-angled triangle on the Cartesian plane and apply Pythagoras’ theorem to determine the length of the interval joining the 2 points"
+     },
+     {
+      "code": "ma_k_10_cp_lia_bet_stg5_02",
+      "title": "Use graphing applications to find the distance between 2 points on the Cartesian plane"
+     }
+    ]
+   },
+   {
+    "title": "Recognise and graph equations",
+    "code": "MA_K_10_CG_LIA_GRA",
+    "items": [
+     {
+      "code": "ma_k_10_cp_lia_gra_stg5_01",
+      "title": "Recognise that equations of the form y=mx+c represent linear relationships or straight lines"
+     },
+     {
+      "code": "ma_k_10_cp_lia_gra_stg5_02",
+      "title": "Construct tables of values and use coordinates to graph a variety of linear relationships on the Cartesian plane, with and without digital tools"
+     },
+     {
+      "code": "ma_k_10_cp_lia_gra_stg5_03",
+      "title": "Identify the x- and y- intercepts of lines"
+     },
+     {
+      "code": "ma_k_10_cp_lia_gra_stg5_04",
+      "title": "Determine whether a point lies on a line using substitution"
+     }
+    ]
+   },
+   {
+    "title": "Examine parallel, horizontal and vertical lines",
+    "code": "MA_K_10_CG_LIA_HOR",
+    "items": [
+     {
+      "code": "ma_k_10_cp_lia_hor_stg5_01",
+      "title": "Explain that parallel lines have equal gradients/slopes"
+     },
+     {
+      "code": "ma_k_10_cp_lia_hor_stg5_02",
+      "title": "Explain why the x-axis has the equation y=0 and the y-axis has the equation x=0"
+     },
+     {
+      "code": "ma_k_10_cp_lia_hor_stg5_03",
+      "title": "Recognise y=c as a line parallel to the x-axis and x=k as a line parallel to the y-axis"
+     },
+     {
+      "code": "ma_k_10_cp_lia_hor_stg5_04",
+      "title": "Graph vertical and horizontal lines"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "codename": "fa8d9baa84",
+  "title": "Indices C (Path)",
+  "outcomes": [
+   {
+    "code": "MA5-IND-P-02",
+    "desc": "describes and performs operations with surds and fractional indices (Path: Adv)"
+   }
+  ],
+  "groups": [
+   {
+    "title": "Describe surds",
+    "code": "MA_K_10_CG_INC_SUR",
+    "items": [
+     {
+      "code": "ma_k_10_cp_inc_sur_stg5_01",
+      "title": "Describe a real number as a number that can be represented by a point on the number line"
+     },
+     {
+      "code": "ma_k_10_cp_inc_sur_stg5_02",
+      "title": "Examine the differences between rational and irrational numbers and recognise that all rational and irrational numbers are real"
+     },
+     {
+      "code": "ma_k_10_cp_inc_sur_stg5_03",
+      "title": "Convert between recurring decimals and their fractional form using digital tools"
+     },
+     {
+      "code": "ma_k_10_cp_inc_sur_stg5_04",
+      "title": "Describe the term surd as referring to irrational expressions of the form xn where x is a rational number and n is an integer such that n≥2, and x>0 when n is even"
+     },
+     {
+      "code": "ma_k_10_cp_inc_sur_stg5_05",
+      "title": "Recognise that a surd is an exact value that can be approximated by a rounded decimal"
+     },
+     {
+      "code": "ma_k_10_cp_inc_sur_stg5_06",
+      "title": "Demonstrate that √(x) is undefined for x<0 and that √(x)=0 when x=0 using digital tools"
+     },
+     {
+      "code": "ma_k_10_cp_inc_sur_stg5_07",
+      "title": "Describe √(x) as the positive square root of x for x>0 and √(0)=0"
+     }
+    ]
+   },
+   {
+    "title": "Apply knowledge of surds to solve problems",
+    "code": "MA_K_10_CG_INC_KNO",
+    "items": [
+     {
+      "code": "ma_k_10_cp_inc_kno_stg5_01",
+      "title": "Establish and apply the following results for x>0 and y>0: √(x)^2=x=√(x^2), √(xy)=√(x)×√(y) and √((x)/(y))=(√(x))/(√(y))"
+     },
+     {
+      "code": "ma_k_10_cp_inc_kno_stg5_02",
+      "title": "Apply the 4 operations to simplify expressions involving surds"
+     },
+     {
+      "code": "ma_k_10_cp_inc_kno_stg5_03",
+      "title": "Expand and simplify expressions involving surds"
+     },
+     {
+      "code": "ma_k_10_cp_inc_kno_stg5_04",
+      "title": "Rationalise the denominators of surds of the form (a√(b))/(c√(d))"
+     }
+    ]
+   },
+   {
+    "title": "Describe and use fractional indices",
+    "code": "MA_K_10_CG_INC_ION",
+    "items": [
+     {
+      "code": "ma_k_10_cp_inc_ion_stg5_01",
+      "title": "Apply index laws to describe fractional indices as: a^(1)/(n)=an and a^(m)/(n)=a^mn=a^nm"
+     },
+     {
+      "code": "ma_k_10_cp_inc_ion_stg5_02",
+      "title": "Translate expressions in surd form to expressions in index form and vice versa"
+     },
+     {
+      "code": "ma_k_10_cp_inc_ion_stg5_03",
+      "title": "Evaluate numerical expressions involving fractional indices including using digital tools"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "codename": "fa90736232",
+  "title": "Variation and rates of change B (Path)",
+  "outcomes": [
+   {
+    "code": "MA5-RAT-P-02",
+    "desc": "analyses and constructs graphs relating to rates of change (Path: Stn, Adv)"
+   }
+  ],
+  "groups": [
+   {
+    "title": "Analyse graphs that are decreasing or increasing at a constant rate",
+    "code": "MA_K_10_CG_VAB_AGT",
+    "items": [
+     {
+      "code": "ma_k_10_cp_vab_agt_stg5_01",
+      "title": "Describe direct variation graphs as increasing at a constant rate and interpret the gradient of the line as the rate of change"
+     },
+     {
+      "code": "ma_k_10_cp_vab_agt_stg5_02",
+      "title": "Interpret and analyse further graphs that exhibit a constant rate of change, including those that are decreasing at a constant rate"
+     }
+    ]
+   },
+   {
+    "title": "Analyse the relationship between graphs and variable rates of change",
+    "code": "MA_K_10_CG_VAB_ARB",
+    "items": [
+     {
+      "code": "ma_k_10_cp_vab_arb_stg5_01",
+      "title": "Interpret distance–time graphs when the speed is variable , describing the rate of increase or decrease, the initial and final points, constant relationships represented by straight lines and variable relationships represented by curved lines"
+     },
+     {
+      "code": "ma_k_10_cp_vab_arb_stg5_02",
+      "title": "Describe the rate of change between variables in a variety of contexts including direct and inverse variation"
+     },
+     {
+      "code": "ma_k_10_cp_vab_arb_stg5_03",
+      "title": "Describe qualitatively the rate of change of a graph, using terms such as increasing at a decreasing rate"
+     }
+    ]
+   },
+   {
+    "title": "Construct graphical representations of rates of change",
+    "code": "MA_K_10_CG_VAB_CGR",
+    "items": [
+     {
+      "code": "ma_k_10_cp_vab_cgr_stg5_01",
+      "title": "Represent a given description of a variable rate of change of one quantity over time"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "codename": "fa9b67bc3e",
+  "title": "Variation and rates of change A (Path)",
+  "outcomes": [
+   {
+    "code": "MA5-RAT-P-01",
+    "desc": "identifies and solves problems involving direct and inverse variation and their graphical representations (Path: Stn, Adv)"
+   }
+  ],
+  "groups": [
+   {
+    "title": "Identify and describe problems involving direct and inverse variation",
+    "code": "MA_K_10_CG_VAA_IID",
+    "items": [
+     {
+      "code": "ma_k_10_cp_vaa_iid_stg5_01",
+      "title": "Describe typical examples of direct variation / proportion"
+     },
+     {
+      "code": "ma_k_10_cp_vaa_iid_stg5_02",
+      "title": "Apply the language of direct variation to everyday contexts: y is directly proportional to x, y is proportional to x, y varies directly as x"
+     },
+     {
+      "code": "ma_k_10_cp_vaa_iid_stg5_03",
+      "title": "Identify and represent direct variation/proportion as y∝x ( y is proportional to x ) or y=kx, where k is the constant of variation"
+     },
+     {
+      "code": "ma_k_10_cp_vaa_iid_stg5_04",
+      "title": "Describe typical examples of inverse (indirect) variation"
+     },
+     {
+      "code": "ma_k_10_cp_vaa_iid_stg5_05",
+      "title": "Apply the language of inverse variation to everyday contexts: y is inversely proportional to x , y is proportional to the reciprocal of x , y varies inversely as x"
+     },
+     {
+      "code": "ma_k_10_cp_vaa_iid_stg5_06",
+      "title": "Identify and represent inverse variation/proportion as y∝(1)/(x) ( y is inversely proportional to x) or y=(k)/(x), where k is the constant of variation"
+     }
+    ]
+   },
+   {
+    "title": "Identify and describe graphs involving direct and inverse variation",
+    "code": "MA_K_10_CG_VAA_IDG",
+    "items": [
+     {
+      "code": "ma_k_10_cp_vaa_idg_stg5_01",
+      "title": "Recognise and describe direct variation from graphs, noting that the graph of y=kx is a straight line passing through the origin, with its gradient k being the constant of variation"
+     },
+     {
+      "code": "ma_k_10_cp_vaa_idg_stg5_02",
+      "title": "Recognise and describe inverse variation from graphs, noting that the graph of y=(k)/(x) is a curve"
+     }
+    ]
+   },
+   {
+    "title": "Solve problems involving direct and inverse variation and examine the relationship between graphs and equations corresponding to proportionality",
+    "code": "MA_K_10_CG_VAA_SID",
+    "items": [
+     {
+      "code": "ma_k_10_cp_vaa_sid_stg5_01",
+      "title": "Solve problems involving direct or inverse variation using an equation"
+     },
+     {
+      "code": "ma_k_10_cp_vaa_sid_stg5_02",
+      "title": "Use linear conversion graphs to convert from one unit to another"
+     },
+     {
+      "code": "ma_k_10_cp_vaa_sid_stg5_03",
+      "title": "Graph equations representing direct variation, with or without digital tools"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "codename": "fa9dbfae94",
+  "title": "Non-linear relationships B",
+  "outcomes": [
+   {
+    "code": "MA5-NLI-C-02",
+    "desc": "identifies and compares features of parabolas and exponential curves in various contexts"
+   }
+  ],
+  "groups": [
+   {
+    "title": "Graph and examine quadratic relationships",
+    "code": "MA_K_10_CG_NOB_REA",
+    "items": [
+     {
+      "code": "ma_k_10_cp_nob_rea_stg5_01",
+      "title": "Graph and compare parabolas of the form y=kx^2 and y=kx^2+c using graphing applications"
+     },
+     {
+      "code": "ma_k_10_cp_nob_rea_stg5_02",
+      "title": "Identify and describe the key features of parabolas of the form y=kx^2 and y=kx^2+c including the vertex, x- and y-intercepts, axis of symmetry and concavity"
+     }
+    ]
+   },
+   {
+    "title": "Graph and examine exponential relationships",
+    "code": "MA_K_10_CG_NOB_SHI",
+    "items": [
+     {
+      "code": "ma_k_10_cp_nob_shi_stg5_01",
+      "title": "Graph and compare exponential curves of the form y=a^x using graphing applications"
+     },
+     {
+      "code": "ma_k_10_cp_nob_shi_stg5_02",
+      "title": "Describe features of exponential curves including the y-intercept, asymptote and the nature of the curve for very large and very small values of x"
+     }
+    ]
+   },
+   {
+    "title": "Distinguish between linear, quadratic and exponential relationships by examining their graphical representations",
+    "code": "MA_K_10_CG_NOB_DIS",
+    "items": [
+     {
+      "code": "ma_k_10_cp_nob_dis_stg5_01",
+      "title": "Associate graphs of straight lines , parabolas and exponential curves with the appropriate equations"
+     },
+     {
+      "code": "ma_k_10_cp_nob_dis_stg5_02",
+      "title": "Recognise non-linear relationships in real-life contexts and solve related problems"
+     },
+     {
+      "code": "ma_k_10_cp_nob_dis_stg5_03",
+      "title": "Use graphing applications to solve a pair of simultaneous equations where one equation is non-linear and interpret the solution"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "codename": "faa621ba82",
+  "title": "Area and surface area B (Path)",
+  "outcomes": [
+   {
+    "code": "MA5-ARE-P-01",
+    "desc": "applies knowledge of the surface area of right pyramids and cones, spheres and composite solids to solve problems (Path: Stn, Adv)"
+   }
+  ],
+  "groups": [
+   {
+    "title": "Solve problems involving surface areas",
+    "code": "MA_K_10_CG_ASB_SFA",
+    "items": [
+     {
+      "code": "ma_k_10_cp_asb_sfa_stg5_01",
+      "title": "Identify the perpendicular heights and slant heights of right pyramids and right cones"
+     },
+     {
+      "code": "ma_k_10_cp_asb_sfa_stg5_02",
+      "title": "Apply Pythagoras’ theorem to find the slant heights, base lengths and perpendicular heights of right pyramids and right cones"
+     },
+     {
+      "code": "ma_k_10_cp_asb_sfa_stg5_03",
+      "title": "Solve problems involving the surface areas of right pyramids and compare methods of solution"
+     },
+     {
+      "code": "ma_k_10_cp_asb_sfa_stg5_04",
+      "title": "Apply the formula to find the curved surface area of right cones: A=πrl , where r is the length of the radius and l is the slant height"
+     },
+     {
+      "code": "ma_k_10_cp_asb_sfa_stg5_05",
+      "title": "Apply the formula to find the surface area of spheres: A= 4πr^2 , where r is the length of the radius"
+     },
+     {
+      "code": "ma_k_10_cp_asb_sfa_stg5_06",
+      "title": "Solve problems involving the surface area of solids in a variety of contexts including composite solids"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "codename": "fab476201c",
+  "title": "Volume A",
+  "outcomes": [
+   {
+    "code": "MA5-VOL-C-01",
+    "desc": "solves problems involving the volume of composite solids consisting of right prisms and cylinders"
+   }
+  ],
+  "groups": [
+   {
+    "title": "Solve problems involving composite solids consisting of right prisms and cylinders",
+    "code": "MA_K_10_CG_VOA_SIC",
+    "items": [
+     {
+      "code": "ma_k_10_cp_voa_sic_stg5_01",
+      "title": "Find the volumes of composite right prisms with uniform cross-sections that may be dissected into triangles and quadrilaterals"
+     },
+     {
+      "code": "ma_k_10_cp_voa_sic_stg5_02",
+      "title": "Find the volumes of right prisms that have uniform cross-sections in the form of sectors , semicircles and quadrants"
+     },
+     {
+      "code": "ma_k_10_cp_voa_sic_stg5_03",
+      "title": "Calculate volumes of composite solids consisting of right prisms and cylinders"
+     },
+     {
+      "code": "ma_k_10_cp_voa_sic_stg5_04",
+      "title": "Solve practical problems related to the volumes and capacities of composite solids"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "codename": "fab720e184",
+  "title": "Linear relationships C (Path)",
+  "outcomes": [
+   {
+    "code": "MA5-LIN-P-01",
+    "desc": "describes and applies transformations, the midpoint, gradient/slope and distance formulas, and equations of lines to solve problems (Path: Adv)"
+   }
+  ],
+  "groups": [
+   {
+    "title": "Apply formulas to find the midpoint and gradient/slope of an interval on the Cartesian plane",
+    "code": "MA_K_10_CG_LNC_FIN",
+    "items": [
+     {
+      "code": "ma_k_10_cp_lnc_fin_stg5_01",
+      "title": "Apply the formula to find the midpoint of the interval joining 2 points on the Cartesian plane: Mx,y=(x)/(1+x22),(y)/(1+y22)"
+     },
+     {
+      "code": "ma_k_10_cp_lnc_fin_stg5_02",
+      "title": "Use the relationship m=(rise)/(run) to establish the formula for the gradient/slope ( m) of the interval joining the 2 points x1, y1 and x2,y2 on the Cartesian plane: m=(y)/(2 - y1x2 - x1)"
+     },
+     {
+      "code": "ma_k_10_cp_lnc_fin_stg5_03",
+      "title": "Apply the gradient formula to find the gradient of the interval joining 2 points on the Cartesian plane"
+     }
+    ]
+   },
+   {
+    "title": "Apply the distance formula to find the distance between 2 points located on the Cartesian plane",
+    "code": "MA_K_10_CG_LNC_DIS",
+    "items": [
+     {
+      "code": "ma_k_10_cp_lnc_dis_stg5_01",
+      "title": "Apply knowledge of Pythagoras’ theorem to establish the formula for the distance ( d) between the 2 points x1, y1 and x2,y2 on the Cartesian plane: d=√(x^2-x12+y^2-y12)"
+     },
+     {
+      "code": "ma_k_10_cp_lnc_dis_stg5_02",
+      "title": "Apply the distance formula to find the distance between 2 points on the Cartesian plane"
+     }
+    ]
+   },
+   {
+    "title": "Use various forms of the equation of a straight line",
+    "code": "MA_K_10_CG_LNC_STA",
+    "items": [
+     {
+      "code": "ma_k_10_cp_lnc_sta_stg5_01",
+      "title": "Rearrange linear equations from gradient–intercept form y=mx+c to general form (ax+by+c=0) and vice versa"
+     },
+     {
+      "code": "ma_k_10_cp_lnc_sta_stg5_02",
+      "title": "Find the x- and y-intercepts of a straight line in any form"
+     },
+     {
+      "code": "ma_k_10_cp_lnc_sta_stg5_03",
+      "title": "Graph the equation of a straight line in any form"
+     },
+     {
+      "code": "ma_k_10_cp_lnc_sta_stg5_04",
+      "title": "Use the point–gradient form ( y-y1=mx-x1) or the gradient–intercept form ( y=mx+c) to find the equation of a line passing through a point x1, y1, with a given gradient m"
+     },
+     {
+      "code": "ma_k_10_cp_lnc_sta_stg5_05",
+      "title": "Use the gradient and the point–gradient form to find the equation of a line passing through 2 points"
+     },
+     {
+      "code": "ma_k_10_cp_lnc_sta_stg5_06",
+      "title": "Find the equation of a line that is parallel or perpendicular to a given line in any form"
+     },
+     {
+      "code": "ma_k_10_cp_lnc_sta_stg5_07",
+      "title": "Determine and justify whether 2 given lines are parallel or perpendicular"
+     }
+    ]
+   },
+   {
+    "title": "Solve problems by applying coordinate geometry formulas",
+    "code": "MA_K_10_CG_LNC_SAC",
+    "items": [
+     {
+      "code": "ma_k_10_cp_lnc_sac_stg5_01",
+      "title": "Solve problems including those involving geometrical figures by applying coordinate geometry formulas"
+     }
+    ]
+   },
+   {
+    "title": "Identify line and rotational symmetries",
+    "code": "MA_K_10_CG_LNC_ILA",
+    "items": [
+     {
+      "code": "ma_k_10_cp_lnc_ila_stg5_01",
+      "title": "Identify lines (axes) and rotational symmetry in plane shapes"
+     },
+     {
+      "code": "ma_k_10_cp_lnc_ila_stg5_02",
+      "title": "Identify line and rotational symmetry in various linear and non-linear graphs"
+     }
+    ]
+   },
+   {
+    "title": "Describe translations, reflections in an axis, and rotations through multiples of 90 degrees on the Cartesian plane, using coordinates",
+    "code": "MA_K_10_CG_LNC_DTR",
+    "items": [
+     {
+      "code": "ma_k_10_cp_lnc_dtr_stg5_01",
+      "title": "Apply the notation P' to name the image resulting from applying a transformation to a point P on the Cartesian plane"
+     },
+     {
+      "code": "ma_k_10_cp_lnc_dtr_stg5_02",
+      "title": "Determine and plot the coordinates for P' resulting from translating P one or more times"
+     },
+     {
+      "code": "ma_k_10_cp_lnc_dtr_stg5_03",
+      "title": "Determine and plot the coordinates for P' resulting from reflecting P in either the x - or y -axis"
+     },
+     {
+      "code": "ma_k_10_cp_lnc_dtr_stg5_04",
+      "title": "Determine and plot the coordinates for P' resulting from rotating P by a multiple of 90^° about the origin"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "codename": "fab73ea3dd",
+  "title": "Financial mathematics B",
+  "outcomes": [
+   {
+    "code": "MA5-FIN-C-02",
+    "desc": "solves financial problems involving compound interest and depreciation"
+   }
+  ],
+  "groups": [
+   {
+    "title": "Solve problems involving compound interest and depreciation",
+    "code": "MA_K_10_CG_FIB_SPC",
+    "items": [
+     {
+      "code": "ma_k_10_cp_fib_spc_stg5_01",
+      "title": "Examine compound interest for up to 3 time periods using repetition of the formula for simple interest"
+     },
+     {
+      "code": "ma_k_10_cp_fib_spc_stg5_02",
+      "title": "Associate the calculation of the total value of a compound interest investment with repeated multiplication, using digital tools"
+     },
+     {
+      "code": "ma_k_10_cp_fib_spc_stg5_03",
+      "title": "Establish and use the formula FV=PV1+r^n to find compound interest where FV = future value of the investment, PV= present value of the investment, r= interest rate per time period and n= number of time periods"
+     },
+     {
+      "code": "ma_k_10_cp_fib_spc_stg5_04",
+      "title": "Solve problems involving compound interest"
+     },
+     {
+      "code": "ma_k_10_cp_fib_spc_stg5_05",
+      "title": "Compare simple interest with compound interest in practical situations"
+     },
+     {
+      "code": "ma_k_10_cp_fib_spc_stg5_06",
+      "title": "Use the compound interest formula to establish the depreciation formula S=V01-r^n where S= salvage value, V0= initial value of the asset, r= depreciation rate per time period and n= number of periods"
+     },
+     {
+      "code": "ma_k_10_cp_fib_spc_stg5_07",
+      "title": "Solve problems involving the depreciation of an asset"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "codename": "fab83522c4",
+  "title": "Equations B (Path)",
+  "outcomes": [
+   {
+    "code": "MA5-EQU-P-01",
+    "desc": "solves monic quadratic equations, linear inequalities and cubic equations of the form ax^3=k (Path: Adv)"
+   }
+  ],
+  "groups": [
+   {
+    "title": "Solve monic quadratic equations",
+    "code": "MA_K_10_CG_EQB_MON",
+    "items": [
+     {
+      "code": "ma_k_10_cp_eqb_mon_stg5_01",
+      "title": "Solve quadratic equations of the form ax^2+bx+c=0 , limited to a=1 , using factors"
+     }
+    ]
+   },
+   {
+    "title": "Solve cubic equations",
+    "code": "MA_K_10_CG_EQB_CUE",
+    "items": [
+     {
+      "code": "ma_k_10_cp_eqb_cue_stg5_01",
+      "title": "Determine that for any value of k there is a unique value of x that solves a cubic equation of the form ax^3=k where a≠0"
+     },
+     {
+      "code": "ma_k_10_cp_eqb_cue_stg5_02",
+      "title": "Solve cubic equations of the form ax^3=k , leaving answers in exact form and as decimal approximations"
+     }
+    ]
+   },
+   {
+    "title": "Solve linear inequalities and graph their solutions on a number line",
+    "code": "MA_K_10_CG_EQB_INE",
+    "items": [
+     {
+      "code": "ma_k_10_cp_eqb_ine_stg5_01",
+      "title": "Represent inequalities on a number line"
+     },
+     {
+      "code": "ma_k_10_cp_eqb_ine_stg5_02",
+      "title": "Solve linear inequalities, including those with negative numbers, and graph the solutions"
+     },
+     {
+      "code": "ma_k_10_cp_eqb_ine_stg5_03",
+      "title": "Recognise that an inequality has an infinite number of solutions unless other restrictions are introduced"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "codename": "fac28d3aef",
+  "title": "Polynomials (Path)",
+  "outcomes": [
+   {
+    "code": "MA5-POL-P-01",
+    "desc": "defines, operates with and graphs polynomials and applies the factor and remainder theorems to solve problems (Path: Adv, Ext)"
+   }
+  ],
+  "groups": [
+   {
+    "title": "Define and operate with polynomials",
+    "code": "MA_K_10_CG_POL_POL",
+    "items": [
+     {
+      "code": "ma_k_10_cp_pol_pol_stg5_01",
+      "title": "Recognise a polynomial expression anx^n+an - 1x^n - 1+…+a2x^2+a1x+a0 where n=0, 1, 2… and a0, a1, a2,…,an are real numbers"
+     },
+     {
+      "code": "ma_k_10_cp_pol_pol_stg5_02",
+      "title": "Describe polynomials using terms such as degree, leading term, coefficient and leading coefficient, constant term, monic and non-monic"
+     },
+     {
+      "code": "ma_k_10_cp_pol_pol_stg5_03",
+      "title": "Define a monic polynomial as having a leading coefficient of one"
+     },
+     {
+      "code": "ma_k_10_cp_pol_pol_stg5_04",
+      "title": "Apply the notation P(x) for polynomials and P(c) to indicate the value of P(x) for x=c"
+     },
+     {
+      "code": "ma_k_10_cp_pol_pol_stg5_05",
+      "title": "Add, subtract and multiply polynomials"
+     }
+    ]
+   },
+   {
+    "title": "Divide polynomials",
+    "code": "MA_K_10_CG_POL_MIA",
+    "items": [
+     {
+      "code": "ma_k_10_cp_pol_mia_stg5_01",
+      "title": "Identify the dividend , divisor, quotient and remainder in numerical division"
+     },
+     {
+      "code": "ma_k_10_cp_pol_mia_stg5_02",
+      "title": "Divide a polynomial by a linear polynomial to find the quotient and remainder"
+     },
+     {
+      "code": "ma_k_10_cp_pol_mia_stg5_03",
+      "title": "Express a polynomial in the form Px=D(x)Qx+R(x) , where D(x) is the divisor, Q(x) is the quotient and Rx is the remainder"
+     }
+    ]
+   },
+   {
+    "title": "Apply the factor and remainder theorems to solve problems",
+    "code": "MA_K_10_CG_POL_LEM",
+    "items": [
+     {
+      "code": "ma_k_10_cp_pol_lem_stg5_01",
+      "title": "Verify the remainder theorem and use it to find factors of polynomials and solve related problems"
+     },
+     {
+      "code": "ma_k_10_cp_pol_lem_stg5_02",
+      "title": "Develop and apply the factor theorem to factorise particular polynomials completely and solve related problems"
+     },
+     {
+      "code": "ma_k_10_cp_pol_lem_stg5_03",
+      "title": "Apply the factor theorem and division to find the zeroes of a polynomial P(x) and solve Px=0 (degree ≤4 )"
+     },
+     {
+      "code": "ma_k_10_cp_pol_lem_stg5_04",
+      "title": "State the maximum number of zeroes a polynomial of degree n can have"
+     }
+    ]
+   },
+   {
+    "title": "Graph polynomials",
+    "code": "MA_K_10_CG_POL_APH",
+    "items": [
+     {
+      "code": "ma_k_10_cp_pol_aph_stg5_01",
+      "title": "Graph polynomials in factored form"
+     },
+     {
+      "code": "ma_k_10_cp_pol_aph_stg5_02",
+      "title": "Graph quadratic, cubic and quartic polynomials by factorising and finding the zeroes"
+     },
+     {
+      "code": "ma_k_10_cp_pol_aph_stg5_03",
+      "title": "Relate the term zeroes to polynomial functions and roots to polynomial equations"
+     },
+     {
+      "code": "ma_k_10_cp_pol_aph_stg5_04",
+      "title": "Use graphing applications to determine the effect of single, double and triple roots of a polynomial equation Px=0 on the shape of the graph for y=Px"
+     },
+     {
+      "code": "ma_k_10_cp_pol_aph_stg5_05",
+      "title": "Graph polynomials using the sign of the leading term and the multiplicity of roots for the equation Px=0"
+     },
+     {
+      "code": "ma_k_10_cp_pol_aph_stg5_06",
+      "title": "Use graphing applications to compare the graphs of y=-Px , y=P-x , y=Px+c and y=kPx to the graph of y=Px"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "codename": "fac59b13b0",
+  "title": "Trigonometry A",
+  "outcomes": [
+   {
+    "code": "MA5-TRG-C-01",
+    "desc": "applies trigonometric ratios to solve right-angled triangle problems"
+   }
+  ],
+  "groups": [
+   {
+    "title": "Demonstrate and explain the constancy of trigonometric ratios for a given angle in right-angled triangles",
+    "code": "MA_K_10_CG_TRI_COT",
+    "items": [
+     {
+      "code": "ma_k_10_cp_tri_cot_stg5_01",
+      "title": "Identify and label the hypotenuse , adjacent and opposite sides with respect to a given angle in a right-angled triangle in any orientation"
+     },
+     {
+      "code": "ma_k_10_cp_tri_cot_stg5_02",
+      "title": "Define the sine, cosine and tangent ratios for angles in right-angled triangles and use trigonometric notation sin⁡θ,cos⁡θ,tan⁡θ"
+     },
+     {
+      "code": "ma_k_10_cp_tri_cot_stg5_03",
+      "title": "Identify the sine , cosine and tangent ratios in a right-angled triangle"
+     },
+     {
+      "code": "ma_k_10_cp_tri_cot_stg5_04",
+      "title": "Verify the constancy of the sine, cosine and tangent ratios for a given angle by applying knowledge of similar right-angled triangles"
+     },
+     {
+      "code": "ma_k_10_cp_tri_cot_stg5_05",
+      "title": "Find approximations of the trigonometric ratios for a given angle"
+     },
+     {
+      "code": "ma_k_10_cp_tri_cot_stg5_06",
+      "title": "Find the size of an angle given one of the trigonometric ratios for the angle using digital tools"
+     }
+    ]
+   },
+   {
+    "title": "Apply trigonometry to solve right-angled triangle problems",
+    "code": "MA_K_10_CG_TRI_RAT",
+    "items": [
+     {
+      "code": "ma_k_10_cp_tri_rat_stg5_01",
+      "title": "Apply trigonometry to find the lengths of unknown sides in right-angled triangles with a given angle including angles in degrees and minutes"
+     },
+     {
+      "code": "ma_k_10_cp_tri_rat_stg5_02",
+      "title": "Apply trigonometry to find the size of unknown angles in right-angled triangles including in degrees and minutes"
+     },
+     {
+      "code": "ma_k_10_cp_tri_rat_stg5_03",
+      "title": "Solve a variety of practical problems involving trigonometric ratios in right-angled triangles"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "codename": "fac65551f8",
+  "title": "Data analysis B",
+  "outcomes": [
+   {
+    "code": "MA5-DAT-C-02",
+    "desc": "displays and interprets datasets involving bivariate data"
+   }
+  ],
+  "groups": [
+   {
+    "title": "Identify and describe numerical datasets involving 2 variables",
+    "code": "MA_K_10_CG_DNB_IND",
+    "items": [
+     {
+      "code": "ma_k_10_cp_dnb_ind_stg5_01",
+      "title": "Distinguish between situations involving 1- variable and 2-variable (bivariate) data and explain when each is needed"
+     },
+     {
+      "code": "ma_k_10_cp_dnb_ind_stg5_02",
+      "title": "Explain the difference between variables that have an association and variables that have a causal relationship"
+     },
+     {
+      "code": "ma_k_10_cp_dnb_ind_stg5_03",
+      "title": "Identify and describe the independent variable and dependent variable in relationships with possible cause and effect"
+     }
+    ]
+   },
+   {
+    "title": "Represent datasets involving 2 numerical variables, using a scatter plot and a line of best fit, by eye",
+    "code": "MA_K_10_CG_DNB_DIN",
+    "items": [
+     {
+      "code": "ma_k_10_cp_dnb_din_stg5_01",
+      "title": "Gather data on a topic of interest involving 2 numerical variables"
+     },
+     {
+      "code": "ma_k_10_cp_dnb_din_stg5_02",
+      "title": "Represent the data using a scatter plot"
+     },
+     {
+      "code": "ma_k_10_cp_dnb_din_stg5_03",
+      "title": "Create a line of best fit , by eye, on an existing scatter plot"
+     }
+    ]
+   },
+   {
+    "title": "Interpret data involving 2 numerical variables, using graphical representations",
+    "code": "MA_K_10_CG_DNB_IDN",
+    "items": [
+     {
+      "code": "ma_k_10_cp_dnb_idn_stg5_01",
+      "title": "Describe informally the association between 2 numerical variables and apply terminology about form (linear), strength (strong, moderate or weak) and direction (positive or negative)"
+     },
+     {
+      "code": "ma_k_10_cp_dnb_idn_stg5_02",
+      "title": "Use the line of best fit, by eye, to make predictions between known data values ( interpolation ) and what might happen beyond known data values (extrapolation)"
+     },
+     {
+      "code": "ma_k_10_cp_dnb_idn_stg5_03",
+      "title": "Explain the limitations of the model when making predictions"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "codename": "facb3aa952",
+  "title": "Financial mathematics A",
+  "outcomes": [
+   {
+    "code": "MA5-FIN-C-01",
+    "desc": "solves financial problems involving simple interest, earning money and spending money"
+   }
+  ],
+  "groups": [
+   {
+    "title": "Solve problems involving earning money",
+    "code": "MA_K_10_CG_FIN_SPI",
+    "items": [
+     {
+      "code": "ma_k_10_cp_fin_spi_stg5_01",
+      "title": "Solve problems involving wages given an hourly rate of pay including penalty rates for overtime, weekends and public holidays"
+     },
+     {
+      "code": "ma_k_10_cp_fin_spi_stg5_02",
+      "title": "Calculate earnings from non-wage sources exploring commission , piecework and royalties"
+     },
+     {
+      "code": "ma_k_10_cp_fin_spi_stg5_03",
+      "title": "Calculate weekly, fortnightly, monthly and yearly earnings assuming 1 year = 52 weeks"
+     },
+     {
+      "code": "ma_k_10_cp_fin_spi_stg5_04",
+      "title": "Calculate leave loading by finding a percentage of eligible normal pay"
+     },
+     {
+      "code": "ma_k_10_cp_fin_spi_stg5_05",
+      "title": "Investigate sources of published tables or online calculators and use these to calculate the weekly, fortnightly or monthly tax to be deducted from a worker’s pay under the Australian Pay-As-You-Go (PAYG) taxation system"
+     },
+     {
+      "code": "ma_k_10_cp_fin_spi_stg5_06",
+      "title": "Determine annual taxable income by exploring allowable deductions and current tax rates"
+     },
+     {
+      "code": "ma_k_10_cp_fin_spi_stg5_07",
+      "title": "Calculate net earnings after deductions and taxation"
+     }
+    ]
+   },
+   {
+    "title": "Solve problems involving simple interest",
+    "code": "MA_K_10_CG_FIN_SPS",
+    "items": [
+     {
+      "code": "ma_k_10_cp_fin_sps_stg5_01",
+      "title": "Establish and use the formula I=Prn to find simple interest where I= simple interest, P= principal, r= interest rate per time period and n= number of time periods"
+     },
+     {
+      "code": "ma_k_10_cp_fin_sps_stg5_02",
+      "title": "Apply the simple interest formula to solve problems related to investing money at simple interest rates, both algebraically and graphically"
+     }
+    ]
+   },
+   {
+    "title": "Solve problems involving spending money",
+    "code": "MA_K_10_CG_FIN_SSM",
+    "items": [
+     {
+      "code": "ma_k_10_cp_fin_ssm_stg5_01",
+      "title": "Calculate the cost of buying items on terms, by paying an initial deposit and making regular repayments"
+     },
+     {
+      "code": "ma_k_10_cp_fin_ssm_stg5_02",
+      "title": "Examine payment options involving buy now , pay later and investigate the costs associated with these schemes for purchasing goods"
+     },
+     {
+      "code": "ma_k_10_cp_fin_ssm_stg5_03",
+      "title": "Examine the principles behind short-term loans involving small dollar amounts and compare borrowing costs associated with using these products"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "codename": "fad171c0a4",
+  "title": "Trigonometry B",
+  "outcomes": [
+   {
+    "code": "MA5-TRG-C-02",
+    "desc": "applies trigonometry to solve problems, including bearings and angles of elevation and depression"
+   }
+  ],
+  "groups": [
+   {
+    "title": "Solve right-angled triangle problems involving angles of elevation and depression",
+    "code": "MA_K_10_CG_TRB_SAT",
+    "items": [
+     {
+      "code": "ma_k_10_cp_trb_sat_stg5_01",
+      "title": "Identify and describe angles of elevation and depression"
+     },
+     {
+      "code": "ma_k_10_cp_trb_sat_stg5_02",
+      "title": "Solve practical problems involving angles of elevation and depression"
+     }
+    ]
+   },
+   {
+    "title": "Solve right-angled triangle problems involving bearings",
+    "code": "MA_K_10_CG_TRB_PIB",
+    "items": [
+     {
+      "code": "ma_k_10_cp_trb_pib_stg5_01",
+      "title": "Identify and interpret true bearings and compass bearings"
+     },
+     {
+      "code": "ma_k_10_cp_trb_pib_stg5_02",
+      "title": "Explain the difference between true bearings and compass bearings and convert between them"
+     },
+     {
+      "code": "ma_k_10_cp_trb_pib_stg5_03",
+      "title": "Solve practical problems involving bearings"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "codename": "fad37504e5",
+  "title": "Area and surface area A",
+  "outcomes": [
+   {
+    "code": "MA5-ARE-C-01",
+    "desc": "solves problems involving the surface area of right prisms and practical problems involving the area of composite shapes and solids"
+   }
+  ],
+  "groups": [
+   {
+    "title": "Solve problems involving areas and surface areas",
+    "code": "MA_K_10_CG_AAS_PIA",
+    "items": [
+     {
+      "code": "ma_k_10_cp_aas_pia_stg5_01",
+      "title": "Solve practical problems involving the areas of composite shapes"
+     },
+     {
+      "code": "ma_k_10_cp_aas_pia_stg5_02",
+      "title": "Identify the edge lengths and the faces making up the surface area of prisms"
+     },
+     {
+      "code": "ma_k_10_cp_aas_pia_stg5_03",
+      "title": "Recognise and justify whether a diagram represents a net of a right prism"
+     },
+     {
+      "code": "ma_k_10_cp_aas_pia_stg5_04",
+      "title": "Create and rearrange nets of right prisms"
+     },
+     {
+      "code": "ma_k_10_cp_aas_pia_stg5_05",
+      "title": "Find the surface areas of prisms, given their nets, excluding curved surfaces"
+     },
+     {
+      "code": "ma_k_10_cp_aas_pia_stg5_06",
+      "title": "Solve problems involving surface areas of prisms, excluding curved surfaces"
+     }
+    ]
+   },
+   {
+    "title": "Develop and apply the formula for surface areas of cylinders",
+    "code": "MA_K_10_CG_AAS_FSA",
+    "items": [
+     {
+      "code": "ma_k_10_cp_aas_fsa_stg5_01",
+      "title": "Recognise the curved surface of a cylinder as a rectangle and apply this knowledge to calculate the area of the curved surface"
+     },
+     {
+      "code": "ma_k_10_cp_aas_fsa_stg5_02",
+      "title": "Develop and apply the formula to find the surface area of a closed cylinder: A=2πr^2+2πrh, where r is the length of the radius and h is the perpendicular height"
+     }
+    ]
+   },
+   {
+    "title": "Solve problems involving surface areas of cylinders and related composite solids",
+    "code": "MA_K_10_CG_AAS_SAC",
+    "items": [
+     {
+      "code": "ma_k_10_cp_aas_sac_stg5_01",
+      "title": "Solve problems involving surface areas of cylinders and related composite solids"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "codename": "fad76393f0",
+  "title": "Properties of geometrical figures C (Path)",
+  "outcomes": [
+   {
+    "code": "MA5-GEO-P-02",
+    "desc": "constructs proofs involving congruent triangles and similar triangles and proves properties of plane shapes (Path: Ext)"
+   }
+  ],
+  "groups": [
+   {
+    "title": "Construct formal proofs involving congruent and similar triangles",
+    "code": "MA_K_10_CG_PRC_CFP",
+    "items": [
+     {
+      "code": "ma_k_10_cp_prc_cfp_stg5_01",
+      "title": "Construct formal proofs of the congruence of triangles , preserving the matching order of vertices and drawing relevant conclusions"
+     },
+     {
+      "code": "ma_k_10_cp_prc_cfp_stg5_02",
+      "title": "Construct formal proofs of the similarity of triangles, preserving the matching order of vertices and drawing relevant conclusions"
+     }
+    ]
+   },
+   {
+    "title": "Apply logical reasoning to proofs involving plane shapes",
+    "code": "MA_K_10_CG_PRC_ALR",
+    "items": [
+     {
+      "code": "ma_k_10_cp_prc_alr_stg5_01",
+      "title": "Recognise that a definition is the minimum amount of information needed to identify a particular figure"
+     },
+     {
+      "code": "ma_k_10_cp_prc_alr_stg5_02",
+      "title": "Prove the properties of isosceles and equilateral triangles and special quadrilaterals from the formal definition of the shapes"
+     },
+     {
+      "code": "ma_k_10_cp_prc_alr_stg5_03",
+      "title": "Prove and apply theorems and properties related to triangles and quadrilaterals"
+     },
+     {
+      "code": "ma_k_10_cp_prc_alr_stg5_04",
+      "title": "Prove and apply tests for quadrilaterals"
+     },
+     {
+      "code": "ma_k_10_cp_prc_alr_stg5_05",
+      "title": "Solve numerical and non-numerical problems in Euclidean geometry based on known assumptions and proven theorems"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "codename": "fad97db224",
+  "title": "Indices A",
+  "outcomes": [
+   {
+    "code": "MA5-IND-C-01",
+    "desc": "simplifies algebraic expressions involving positive-integer and zero indices, and establishes the meaning of negative indices for numerical bases"
+   }
+  ],
+  "groups": [
+   {
+    "title": "Extend and apply the index laws to variables, using positive-integer indices and the zero index",
+    "code": "MA_K_10_CG_INA_EAA",
+    "items": [
+     {
+      "code": "ma_k_10_cp_ina_eaa_stg5_01",
+      "title": "Apply the index laws for numerical bases with positive- integer indices to develop the index laws in algebraic form"
+     },
+     {
+      "code": "ma_k_10_cp_ina_eaa_stg5_02",
+      "title": "Establish that x^0=1 algebraically using index laws"
+     },
+     {
+      "code": "ma_k_10_cp_ina_eaa_stg5_03",
+      "title": "Simplify algebraic expressions that involve the zero index"
+     }
+    ]
+   },
+   {
+    "title": "Simplify algebraic products and quotients using index laws",
+    "code": "MA_K_10_CG_INA_SAP",
+    "items": [
+     {
+      "code": "ma_k_10_cp_ina_sap_stg5_01",
+      "title": "Simplify algebraic expressions that involve powers, products and quotients of simple algebraic terms containing positive-integer indices"
+     }
+    ]
+   },
+   {
+    "title": "Apply index laws to numerical expressions with negative-integer indices",
+    "code": "MA_K_10_CG_INA_AIL",
+    "items": [
+     {
+      "code": "ma_k_10_cp_ina_ail_stg5_01",
+      "title": "Apply index notation, patterns and index laws to establish the meaning of negative indices for numerical bases"
+     },
+     {
+      "code": "ma_k_10_cp_ina_ail_stg5_02",
+      "title": "Evaluate numerical expressions involving a negative index by first representing them with a positive index"
+     },
+     {
+      "code": "ma_k_10_cp_ina_ail_stg5_03",
+      "title": "Represent given numbers in index form (integer indices and bases only) and vice versa"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "codename": "fadd685070",
+  "title": "Probability A",
+  "outcomes": [
+   {
+    "code": "MA5-PRO-C-01",
+    "desc": "solves problems involving probabilities in multistage chance experiments and simulations"
+   }
+  ],
+  "groups": [
+   {
+    "title": "Describe multistage chance experiments involving independent and dependent events",
+    "code": "MA_K_10_CG_POA_DMC",
+    "items": [
+     {
+      "code": "ma_k_10_cp_poa_dmc_stg5_01",
+      "title": "Explain the difference between dependent and independent events in experiments involving 2 stages"
+     },
+     {
+      "code": "ma_k_10_cp_poa_dmc_stg5_02",
+      "title": "Explain how the probability of independent and dependent events differs in relation to replacement"
+     }
+    ]
+   },
+   {
+    "title": "Solve problems for multistage chance experiments",
+    "code": "MA_K_10_CG_POA_SPM",
+    "items": [
+     {
+      "code": "ma_k_10_cp_poa_spm_stg5_01",
+      "title": "Record all possible outcomes for multistage chance experiments"
+     },
+     {
+      "code": "ma_k_10_cp_poa_spm_stg5_03",
+      "title": "Determine the probabilities of outcomes for multistage independent events using PA and B=PA×PB, where necessary"
+     },
+     {
+      "code": "ma_k_10_cp_poa_spm_stg5_02",
+      "title": "Determine the probabilities of outcomes for multistage dependent events"
+     },
+     {
+      "code": "ma_k_10_cp_poa_spm_stg5_04",
+      "title": "Associate complementary events with probabilities in multistage chance experiments"
+     }
+    ]
+   },
+   {
+    "title": "Design and use simulations to model and examine situations involving probability",
+    "code": "MA_K_10_CG_POA_DUS",
+    "items": [
+     {
+      "code": "ma_k_10_cp_poa_dus_stg5_01",
+      "title": "Design and conduct a probability simulation , modelling probabilities of events, using digital tools"
+     },
+     {
+      "code": "ma_k_10_cp_poa_dus_stg5_02",
+      "title": "Record and use the results of a probability simulation to predict future events"
+     },
+     {
+      "code": "ma_k_10_cp_poa_dus_stg5_03",
+      "title": "Apply reasoning to evaluate the simulation and its related outcomes"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "codename": "fae172f5e1",
+  "title": "Introduction to networks (Path)",
+  "outcomes": [
+   {
+    "code": "MA5-NET-P-01",
+    "desc": "solves problems involving the characteristics of graphs/networks, planar graphs and Eulerian trails and circuits (Path: Stn)"
+   }
+  ],
+  "groups": [
+   {
+    "title": "Examine and describe a graph/network",
+    "code": "MA_K_10_CG_ITR_EEA",
+    "items": [
+     {
+      "code": "ma_k_10_cp_itr_eea_stg5_01",
+      "title": "Describe a network as a collection of objects (nodes or vertices) interconnected by lines ( edges ) that can represent systems in the real world"
+     },
+     {
+      "code": "ma_k_10_cp_itr_eea_stg5_02",
+      "title": "Examine real-world applications of networks such as social networks, supply chain networks and communication infrastructure, and explore other applications of networks"
+     },
+     {
+      "code": "ma_k_10_cp_itr_eea_stg5_03",
+      "title": "Explain that the terms graph and network are interchangeable"
+     },
+     {
+      "code": "ma_k_10_cp_itr_eea_stg5_04",
+      "title": "Identify and define elements of a graph including vertex , edge and degree"
+     },
+     {
+      "code": "ma_k_10_cp_itr_eea_stg5_05",
+      "title": "Explain that a given graph can be drawn in different ways"
+     }
+    ]
+   },
+   {
+    "title": "Define a planar graph and apply Euler’s formula for planar graphs",
+    "code": "MA_K_10_CG_ITR_DPG",
+    "items": [
+     {
+      "code": "ma_k_10_cp_itr_dpg_stg5_01",
+      "title": "Define a planar graph as any graph that can be drawn in the plane so that no 2 edges cross"
+     },
+     {
+      "code": "ma_k_10_cp_itr_dpg_stg5_02",
+      "title": "Define a non-planar graph as a graph that can never be drawn in the plane without some edges crossing"
+     },
+     {
+      "code": "ma_k_10_cp_itr_dpg_stg5_03",
+      "title": "Demonstrate that some graphs that have crossing edges are still planar if they can be redrawn so that no 2 edges cross"
+     },
+     {
+      "code": "ma_k_10_cp_itr_dpg_stg5_04",
+      "title": "Identify the number of faces in a planar graph"
+     },
+     {
+      "code": "ma_k_10_cp_itr_dpg_stg5_05",
+      "title": "Describe and apply Euler’s formula for planar graphs: v-e+f=2, where v = vertices, e = edges and f = faces"
+     }
+    ]
+   },
+   {
+    "title": "Explain the concept of Eulerian trails and circuits in the context of the Königsberg bridges problem",
+    "code": "MA_K_10_CG_ITR_ETC",
+    "items": [
+     {
+      "code": "ma_k_10_cp_itr_etc_stg5_01",
+      "title": "Explain that a connected graph is a graph that is in one piece, so that any 2 vertices are connected by a path"
+     },
+     {
+      "code": "ma_k_10_cp_itr_etc_stg5_02",
+      "title": "Define a walk on a graph to be a sequence of vertices and edges of a graph"
+     },
+     {
+      "code": "ma_k_10_cp_itr_etc_stg5_03",
+      "title": "Explain the difference between trail , circuit , path and cycle"
+     },
+     {
+      "code": "ma_k_10_cp_itr_etc_stg5_04",
+      "title": "Relate the definition of a trail to an Eulerian trail as a walk in which every edge in the graph is included exactly once"
+     },
+     {
+      "code": "ma_k_10_cp_itr_etc_stg5_05",
+      "title": "Relate the definition of a circuit to an Eulerian circuit that is defined as an Eulerian trail that ends at its starting point"
+     },
+     {
+      "code": "ma_k_10_cp_itr_etc_stg5_06",
+      "title": "Relate Euler’s Seven Bridges of Königsberg network problem to the definition of an Eulerian trail or circuit"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "codename": "fafee6f5b1",
+  "title": "Non-linear relationships A",
+  "outcomes": [
+   {
+    "code": "MA5-NLI-C-01",
+    "desc": "identifies connections between algebraic and graphical representations of quadratic and exponential relationships in various contexts"
+   }
+  ],
+  "groups": [
+   {
+    "title": "Examine the connection between algebraic and graphical representations of quadratics and exponentials",
+    "code": "MA_K_10_CG_NON_CON",
+    "items": [
+     {
+      "code": "ma_k_10_cp_non_con_stg5_01",
+      "title": "Represent quadratic and exponential relationships using graphing applications"
+     },
+     {
+      "code": "ma_k_10_cp_non_con_stg5_02",
+      "title": "Construct a table of values to graph non-linear relationships involving quadratics and exponentials"
+     },
+     {
+      "code": "ma_k_10_cp_non_con_stg5_03",
+      "title": "Explain that quadratic relationships are represented by parabolas"
+     },
+     {
+      "code": "ma_k_10_cp_non_con_stg5_04",
+      "title": "Identify graphs and equations of parabolas and exponential curves"
+     },
+     {
+      "code": "ma_k_10_cp_non_con_stg5_05",
+      "title": "Recognise quadratics and exponentials in real-life contexts"
+     }
+    ]
+   }
+  ]
+ }
+]

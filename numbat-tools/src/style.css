@@ -1,0 +1,22 @@
+/* Numbat Y9 Advanced: course switch, Path chips, proofs, typed surds */
+.nb-course{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem .75rem}
+.nb-course-label{font-weight:800;font-size:.9rem}
+.nb-course-note{flex-basis:100%;font-size:.85rem;color:hsl(var(--muted-foreground))}
+.nb-course .tabs button{min-height:2.5rem}
+.nb-nav-course{display:none}
+@media (min-width:1024px){.nb-nav-course{display:block}.nb-nav-course .nb-course-label{display:none;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase}.nb-nav-course .tabs button{padding:.3rem .7rem;font-size:.85rem;min-height:2rem}}
+.chip-path{background:hsl(var(--primary-soft));color:hsl(var(--primary))}
+
+.nb-proof-gt{margin:0}
+.nb-proof-rows{display:grid;gap:.6rem;padding:0;margin:0;list-style:none}
+.nb-proof-row{display:grid;grid-template-columns:1.8rem minmax(0,1fr) 1.6rem;gap:.5rem;align-items:center}
+.nb-proof-n{width:1.7rem;height:1.7rem;border-radius:999px;display:grid;place-items:center;font-weight:800;font-size:.85rem;background:hsl(var(--primary-soft));color:hsl(var(--primary))}
+.nb-proof-cells{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:.5rem}
+.nb-proof-sel{font-size:1rem;padding:.55rem .6rem;min-height:2.75rem;min-width:0;width:100%;text-overflow:ellipsis}
+.nb-proof-sel.is-right{border-color:hsl(var(--success));background:hsl(var(--success-soft))}
+.nb-proof-sel.is-wrong{border-color:hsl(var(--accent-2));background:hsl(var(--accent-2-soft))}
+.nb-proof-mark{font-weight:900;font-size:1.2rem;text-align:center}
+.nb-proof-mark.ok{color:hsl(var(--success))}.nb-proof-mark.no{color:hsl(var(--accent-2))}
+@media (max-width:640px){.nb-proof-cells{grid-template-columns:minmax(0,1fr)}.nb-proof-row{align-items:start}}
+.nb-proof-t td{text-align:left}
+.nb-sc-list{margin:.25rem 0 0;padding-left:1.1rem;list-style:disc}

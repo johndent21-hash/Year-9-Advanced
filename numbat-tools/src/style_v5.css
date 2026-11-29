@@ -1,0 +1,2 @@
+/* v5 sidebar: course switch block */
+@media (min-width:1024px){:root .site-header .nb-nav-course .nb-course{display:grid;gap:.4rem}:root .site-header .nb-nav-course .nb-course-label{display:block;color:hsl(0 0% 100% / .72)}:root .site-header .nb-nav-course .tabs{display:flex;background:hsl(0 0% 100% / .08);border-radius:12px;padding:4px;gap:4px}:root .site-header .nb-nav-course .tabs button{flex:1;color:hsl(0 0% 100% / .8);background:transparent;border:0}:root .site-header .nb-nav-course .tabs button.active{background:hsl(var(--sg-yellow));color:hsl(var(--sg-ink))}}
