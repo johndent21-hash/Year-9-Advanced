@@ -66,7 +66,7 @@ P = [
              'let i=e.form??`any`,a={ok:!0};if(i===`radical`){a=nbRadForm(t);return a.ok?{correct:!0}:{correct:!1,invalid:!0,feedback:`That’s equivalent, but not finished. `+(a.why??``)}}if(i===`indexForm`&&nbHasFn(t))return{correct:!1,invalid:!0,feedback:`That’s equivalent, but write it with a fractional index, e.g. 7^(1/2), not a root sign.`};if(i===`ratDeg`){a=nbRatForm(t,e);return a.ok?{correct:!0}:{correct:!1,invalid:!0,feedback:`That’s equivalent, but not finished. `+(a.why??``)}}if(i===`surd`||i===`entire`||nbHasFn(t)){a=i===`surd`||i===`entire`||i===`any`?nbSurdForm(t,i):{ok:!1,why:`Write it without a root sign.`};return a.ok?{correct:!0}:{correct:!1,invalid:!0,feedback:`That’s equivalent, but not finished. `+(a.why??``)}}return i===`simplified`?a=lL(t)'),
  # parser: √ ∛ sqrt cbrt as functions
  ('ide', 'else if(e.startsWith(`pi`,n))t.push({k:`num`,v:Math.PI}),n+=2;else if(/[a-zA-Z]/.test(r))',
-         'else if(e.startsWith(`pi`,n))t.push({k:`num`,v:Math.PI}),n+=2;else if(r===`√`||r===`∛`)t.push({k:`fn`,f:r===`√`?`sqrt`:`cbrt`}),n++;else if(e.startsWith(`sqrt`,n)||e.startsWith(`cbrt`,n))t.push({k:`fn`,f:e.slice(n,n+4)}),n+=4;else if(/[a-zA-Z]/.test(r))'),
+         'else if(e.startsWith(`pi`,n)){let z=t[t.length-1];z&&(z.k===`num`||z.k===`var`||z.k===`rp`)&&t.push({k:`op`,v:`*`}),t.push({k:`num`,v:Math.PI}),n+=2}else if(r===`√`||r===`∛`)t.push({k:`fn`,f:r===`√`?`sqrt`:`cbrt`}),n++;else if(e.startsWith(`sqrt`,n)||e.startsWith(`cbrt`,n))t.push({k:`fn`,f:e.slice(n,n+4)}),n+=4;else if(/[a-zA-Z]/.test(r))'),
  ('ki_l', 'if(e.k===`var`)return{t:`var`,n:e.n};if(e.k===`lp`)', 'if(e.k===`var`)return{t:`var`,n:e.n};if(e.k===`fn`)return{t:`fn`,f:e.f,a:c()};if(e.k===`lp`)'),
  ('ki_imp', 'else if(t.k===`var`||t.k===`lp`||t.k===`num`&&(e.t===`paren`||qI(e)))', 'else if(t.k===`var`||t.k===`lp`||t.k===`fn`||t.k===`num`&&(e.t===`paren`||qI(e)))'),
  ('ji', 'case`paren`:return JI(e.a,t)}}', 'case`paren`:return JI(e.a,t);case`fn`:return e.f===`sqrt`?Math.sqrt(JI(e.a,t)):Math.cbrt(JI(e.a,t))}}'),
@@ -107,7 +107,8 @@ def build(src, out, test_out, extra_css):
     k = 'nbMoreVar(p6);'
     assert s.count(k) == 1
     t = s.replace(k, k + 'window.__P6=p6;window.__CL=CL;window.__HU=hu;window.__R7=r7;window.__I7=i7;window.__KI=KI;window.__NB={nbSurdForm,nbProofMark,nbCourse,nbSetCourse,b5,v6,b6,x6,aye};', 1)
-    open(test_out, 'w', encoding='utf8').write(t)
+    SKEL_PRE = '<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>\n'
+    open(test_out, 'w', encoding='utf8').write(SKEL_PRE + t + '\n</body></html>')
     return len(s.encode('utf8'))
 
 os.makedirs(a.out, exist_ok=True)

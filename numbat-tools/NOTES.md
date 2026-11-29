@@ -53,3 +53,7 @@ EQU-P-01 inequalities(3); EQU-P-02 completing square, quad formula, method choic
 - Ch3 DONE (8 skills; 7200 q; all zero). MCH = MC dedup by HTML (dot notation).
 - Ch4 DONE (all REUSE + SC + PP04; 10800 q; zero).
 - Ch5 DONE (13 skills; 11700 q; zero). Marker fix ZI tiny values (patch 'zi'). REUSE copies clean hyphen-minus in steps. Forms: indexForm, radical.
+- Ch6 DONE (10 skills; 9000 q; zero). Proof UI verified desktop+phone (fixed empty-parse bug; full-text captions; Aim label). Test copies now wrapped with service skeleton (viewport meta).
+- Ch7 DONE (11 skills; 9900; zero). pi parsing fix in app (patch ide). Ch8 DONE (REUSE all + PP08; 6300; zero).
+- Ch9 DONE (8 skills; 7200; zero; NOTE y9-dat-bias Std low variety 6-11 per level: written scenario bank — report).
+- Ch10 DONE (12 skills; 10800; zero; y9a-pyramid rebuilt with diagrams; NOTE Std y9-mea-precision L1 variety 18).

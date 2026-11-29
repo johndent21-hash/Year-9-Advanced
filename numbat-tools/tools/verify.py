@@ -20,10 +20,12 @@ A = ap.parse_args()
 D = json.load(open(A.dump))
 
 def P(s, ev=True):
-    s = str(s).replace('−', '-').replace('×', '*').replace('÷', '/').replace('√', 'sqrt').replace('∛', 'cbrt').replace('π', 'pi')
+    s = str(s).replace('−', '-').replace('×', '*').replace('÷', '/').replace('√', 'sqrt').replace('∛', 'cbrt').replace('π', '(pi)')
     s = re.sub(r'cbrt\s*\(([^()]*)\)', r'real_root(\1,3)', s)
     s = re.sub(r'cbrt\s*(\d+)', r'real_root(\1,3)', s)
     s = re.sub(r'sqrt\s*(\d+)', r'sqrt(\1)', s)
+    s = re.sub(r'(?<![A-Za-z_])pi(?![A-Za-z_])', '(pi)', s) if '(pi)' not in s else s
+    s = re.sub(r'(?<![A-Za-z_])([a-z]{2,})(?![A-Za-z_])', lambda m: m.group(1) if m.group(1) in ('pi', 'sqrt', 'real_root') else ('*'.join(m.group(1))), s)
     return parse_expr(s, transformations=TR, evaluate=ev, local_dict={'real_root': sp.real_root, 'sqrt': sp.sqrt, 'pi': sp.pi, 'E': sp.Symbol('E'), 'S': sp.Symbol('S'), 'N': sp.Symbol('N'), 'I': sp.Symbol('I'), 'Q': sp.Symbol('Q'), 'O': sp.Symbol('O')})
 def eq(a, b): return sp.simplify(sp.nsimplify(a) - sp.nsimplify(b)) == 0 if not (isinstance(a, sp.Basic) or isinstance(b, sp.Basic)) else sp.simplify(a - b) == 0
 def num(a):
@@ -154,7 +156,7 @@ def mc_issues(a, prompt=''):
     if any('class="rec"' in o for o in a['options']):
         return ['duplicate option html'] if len(set(a['options'])) != len(a['options']) else []
     opts = [opt_plain(o) for o in a['options']]
-    form_q = bool(re.search(r'complete|fully|simplest|lowest terms|without|which form|best', prompt, re.I))
+    form_q = bool(re.search(r'complete|fully|simplest|lowest terms|without|which form|best|precis|accura|significant', prompt, re.I))
     iss = []
     if len(set(opts)) != len(opts): iss.append('duplicate option text')
     if not (0 <= a['correct'] < len(opts)): iss.append('correct index out of range')
@@ -184,7 +186,7 @@ for sid, S in D.items():
         for q in arr:
             r['n'] += 1
             if 'error' in q: r['gen_error'] += 1; fails.append((key, 'generator error', q['error'])); continue
-            prompts.add(q['plain'] + '|' + (q.get('diagram') or '')[:200])
+            prompts.add(q['plain'] + '|' + str(hash(q.get('diagram') or '')))
             a = q['answer']; m = q.get('meta') or {}
             # recomputation
             if m.get('op'):

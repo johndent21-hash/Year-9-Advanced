@@ -20,3 +20,6 @@
 @media (max-width:640px){.nb-proof-cells{grid-template-columns:minmax(0,1fr)}.nb-proof-row{align-items:start}}
 .nb-proof-t td{text-align:left}
 .nb-sc-list{margin:.25rem 0 0;padding-left:1.1rem;list-style:disc}
+
+.nb-proof-full{grid-column:1/-1;margin:0;font-size:.85rem;line-height:1.35}
+.nb-proof-full span{color:hsl(var(--muted-foreground))}
