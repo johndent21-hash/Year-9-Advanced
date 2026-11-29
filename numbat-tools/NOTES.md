@@ -50,3 +50,6 @@ EQU-P-01 inequalities(3); EQU-P-02 completing square, quad formula, method choic
 ## Progress log
 - Ch1 DONE (17 skills incl SkillCheck+PP; 15300 q; 0 mismatches/marker/MC/steps issues). Test 18 items, 50 min.
 - Ch2 DONE (11 skills; 9900 q; all zero). Typed surds (SURD/form surd, entire) live. y9a-surdsimp/addsub/muldiv rebuilt (typed).
+- Ch3 DONE (8 skills; 7200 q; all zero). MCH = MC dedup by HTML (dot notation).
+- Ch4 DONE (all REUSE + SC + PP04; 10800 q; zero).
+- Ch5 DONE (13 skills; 11700 q; zero). Marker fix ZI tiny values (patch 'zi'). REUSE copies clean hyphen-minus in steps. Forms: indexForm, radical.

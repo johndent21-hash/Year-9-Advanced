@@ -139,7 +139,7 @@ for f in sorted(glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)
     mod.OPS = OPS; mod.P = P; mod.sp = sp; mod.plain_has = plain_has; mod.norm = norm; mod.factor_ok = factor_ok; mod.rnd = rnd
     spec.loader.exec_module(mod)
 
-BAD_TXT = [(r'(?<![\w.])−0(?![.\d])', '−0'), (r'NaN', 'NaN'), (r'undefined', 'undefined'), (r'Infinity', 'Infinity'), (r'\d\.\d{9,}', 'float junk'), (r'\[object', 'object'), (r'(?<=[\s(])-(?=\d)', 'hyphen-minus'), (r'\bnull\b', 'null')]
+BAD_TXT = [(r'(?<![\w.])−0(?![.\d])', '−0'), (r'NaN', 'NaN'), (r'undefined', 'undefined'), (r'Infinity', 'Infinity'), (r'\d\.\d*[1-9]0{6,}[1-9]|\d\.\d*9{7,}', 'float junk'), (r'\[object', 'object'), (r'(?<=[\s(])-(?=\d)', 'hyphen-minus'), (r'\bnull\b', 'null')]
 def clean_issues(txt):
     out = []
     for pat, name in BAD_TXT:
@@ -151,6 +151,8 @@ def opt_plain(o):
     o = re.sub(r'<span class="sqrt">(?:<sup class="root-idx">3</sup>)?<span class="rs">√</span><span class="rad">([\s\S]*?)</span></span>', r'√(\1)', o)
     return re.sub(r'<[^>]+>', '', o.replace('<sup>', '^(').replace('</sup>', ')')).strip()
 def mc_issues(a, prompt=''):
+    if any('class="rec"' in o for o in a['options']):
+        return ['duplicate option html'] if len(set(a['options'])) != len(a['options']) else []
     opts = [opt_plain(o) for o in a['options']]
     form_q = bool(re.search(r'complete|fully|simplest|lowest terms|without|which form|best', prompt, re.I))
     iss = []
@@ -161,7 +163,7 @@ def mc_issues(a, prompt=''):
     for o in opts:
         try:
             s = o.replace(' ', '').replace('°', '').replace('$', '').replace('%', '').replace('cm', '').replace(',', '')
-            if ',' not in o and re.fullmatch(r'[-−\d.+*/^()a-zA-Z√∛π×÷]+', s) and len(s) < 60 and not re.fullmatch(r'[A-Za-z]+', s):
+            if ',' not in o and not re.search(r'[A-Za-z]{3,}', o) and re.fullmatch(r'[-−\d.+*/^()a-zA-Z√∛π×÷]+', s) and len(s) < 60 and not re.fullmatch(r'[A-Za-z]+', s):
                 vals.append(P(s))
             else: vals.append(None)
         except Exception: vals.append(None)
@@ -214,8 +216,8 @@ for sid, S in D.items():
             # steps end with answer
             if not q.get('steps'): r['no_steps'] += 1; fails.append((key, 'no steps', q['plain'][:80]))
             elif m.get('op') and a['kind'] in ('expr', 'num', 'frac'):
-                last = norm(q['plainSteps'][-1]).replace('^(', '^').replace(')', '').replace('(', '')
-                if a['kind'] == 'expr': want = norm(re.sub(r'<[^>]+>', '', a.get('showText') or a['expr'])).replace('*', '').replace('(', '').replace(')', '').replace('sqrt', '√')
+                last = re.sub(r'[()]', '', norm(q['plainSteps'][-1]))
+                if a['kind'] == 'expr': want = norm(re.sub(r'<[^>]+>', '', a.get('showText') or a['expr'])).replace('*', '').replace('sqrt', '√').replace('cbrt', '∛'); want = re.sub(r'[()]', '', want)
                 elif a['kind'] == 'num': want = None
                 else: want = None
                 if want and want.replace('-', '−').replace('−', '-') not in last.replace('−', '-').replace('×', ''):

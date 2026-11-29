@@ -36,6 +36,8 @@ const nm=()=>F(NAMES);
 const plain=h=>String(h).replace(/<sup>(.*?)<\/sup>/g,`^$1`).replace(/<[^>]+>/g,``).replace(/\s+/g,` `).trim();
 /* multiple choice: correct + distractors; options must be distinct by text and (where given) by value */
 const MC=(c,wr,val)=>{const key=x=>val?String(rnd(val(x),9)):plain(x);const seen=new Set([key(c)]),o=[c];for(const x of wr){if(o.length>=5)break;const kk=key(x);if(x==null||seen.has(kk))continue;seen.add(kk);o.push(x)}const s=L(o);return{kind:`mc`,options:s,correct:s.indexOf(c)}};
+/* MC deduplicated by exact HTML (for options that differ only in markup, e.g. dot notation) */
+const MCH=(c,wr)=>{const o=[c];for(const x of wr){if(o.length>=5)break;if(x==null||o.includes(x))continue;o.push(x)}const s=L(o);return{kind:`mc`,options:s,correct:s.indexOf(c)}};
 /* fixed-order MC (e.g. A/B/C/D statements or ordered choices) */
 const MCF=(opts,ci)=>({kind:`mc`,options:opts,correct:ci});
 /* signed term helpers for algebra display (HTML) */
@@ -92,7 +94,8 @@ const L5=(intro,kp,vocab)=>vocab?{intro,keyPoints:kp,vocab}:{intro,keyPoints:kp}
 /* new Advanced skill */
 const ADVS=(o)=>({id:o.id,title:o.title,ref:`NCM 9 Adv Ex ${o.ex}`,lessonNo:o.ex,outcomes:o.outcomes,summary:o.summary,learn:o.learn,gen:o.gen,levels:o.levels,nbPath:pathOf(o.outcomes),...(extOnly(o.outcomes)?{tag:`extension`}:{}),nbAdv:1,...(o.extra||{})});
 /* exercise that really matches an existing skill: same id (shared progress), Advanced label, generator delegates at call time */
-const REUSE=(id,ex,o)=>{const s=STD[id];if(!s)throw Error(`nbY9Adv: missing skill `+id);const c={...s,ref:`NCM 9 Adv Ex ${ex}`,lessonNo:ex,refA:void 0,nbStdRef:s.ref,nbAdv:1,__nbDg:void 0,gen:function(){return s.gen.apply(this,arguments)},...(o||{})};c.nbPath=pathOf(c.outcomes);if(extOnly(c.outcomes))c.tag=`extension`;else delete c.tag;return c};
+const cleanMinus=h=>typeof h===`string`?h.replace(/(^|[\s(=])-(?=\d)/g,`$1−`):h;
+const REUSE=(id,ex,o)=>{const s=STD[id];if(!s)throw Error(`nbY9Adv: missing skill `+id);const c={...s,ref:`NCM 9 Adv Ex ${ex}`,lessonNo:ex,refA:void 0,nbStdRef:s.ref,nbAdv:1,__nbDg:void 0,gen:function(){const q=s.gen.apply(this,arguments);if(q&&Array.isArray(q.steps))q.steps=q.steps.map(cleanMinus);if(q&&q.hint)q.hint=cleanMinus(q.hint);return q},...(o||{})};c.nbPath=pathOf(c.outcomes);if(extOnly(c.outcomes))c.tag=`extension`;else delete c.tag;return c};
 /* generator mixing: with probability p use g2 at level L, otherwise g1 */
 const mixG=(g1,adds)=>function(L){for(const[lv,p,g]of adds)if((lv===L||lv===0)&&I(p))return g(L);return g1(L)};
 const stdGen=id=>{const s=STD[id];if(!s)throw Error(`nbY9Adv: missing skill `+id);return function(L){return s.gen(L)}};

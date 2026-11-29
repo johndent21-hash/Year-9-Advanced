@@ -63,7 +63,7 @@ P = [
  ('cl_mc', 'case`mc`:return{correct:Number(n)===e.correct};', 'case`mc`:return{correct:Number(n)===e.correct};case`proof`:return nbProofCL(e,n);'),
  ('cl_expr', 'case`expr`:{let t,r;try{r=KI(e.expr)}', 'case`expr`:{if(e.form===`surd`||e.form===`entire`){let z=nbSurdPre(e,n);if(z)return z}let t,r;try{r=KI(e.expr)}'),
  ('cl_form', 'let i=e.form??`any`,a={ok:!0};return i===`simplified`?a=lL(t)',
-             'let i=e.form??`any`,a={ok:!0};if(i===`ratDeg`){a=nbRatForm(t,e);return a.ok?{correct:!0}:{correct:!1,invalid:!0,feedback:`That’s equivalent, but not finished. `+(a.why??``)}}if(i===`surd`||i===`entire`||nbHasFn(t)){a=i===`surd`||i===`entire`||i===`any`?nbSurdForm(t,i):{ok:!1,why:`Write it without a root sign.`};return a.ok?{correct:!0}:{correct:!1,invalid:!0,feedback:`That’s equivalent, but not finished. `+(a.why??``)}}return i===`simplified`?a=lL(t)'),
+             'let i=e.form??`any`,a={ok:!0};if(i===`radical`){a=nbRadForm(t);return a.ok?{correct:!0}:{correct:!1,invalid:!0,feedback:`That’s equivalent, but not finished. `+(a.why??``)}}if(i===`indexForm`&&nbHasFn(t))return{correct:!1,invalid:!0,feedback:`That’s equivalent, but write it with a fractional index, e.g. 7^(1/2), not a root sign.`};if(i===`ratDeg`){a=nbRatForm(t,e);return a.ok?{correct:!0}:{correct:!1,invalid:!0,feedback:`That’s equivalent, but not finished. `+(a.why??``)}}if(i===`surd`||i===`entire`||nbHasFn(t)){a=i===`surd`||i===`entire`||i===`any`?nbSurdForm(t,i):{ok:!1,why:`Write it without a root sign.`};return a.ok?{correct:!0}:{correct:!1,invalid:!0,feedback:`That’s equivalent, but not finished. `+(a.why??``)}}return i===`simplified`?a=lL(t)'),
  # parser: √ ∛ sqrt cbrt as functions
  ('ide', 'else if(e.startsWith(`pi`,n))t.push({k:`num`,v:Math.PI}),n+=2;else if(/[a-zA-Z]/.test(r))',
          'else if(e.startsWith(`pi`,n))t.push({k:`num`,v:Math.PI}),n+=2;else if(r===`√`||r===`∛`)t.push({k:`fn`,f:r===`√`?`sqrt`:`cbrt`}),n++;else if(e.startsWith(`sqrt`,n)||e.startsWith(`cbrt`,n))t.push({k:`fn`,f:e.slice(n,n+4)}),n+=4;else if(/[a-zA-Z]/.test(r))'),
@@ -86,6 +86,8 @@ P = [
  ('card', 'children:[Bye(e)??e.lessonNo??t+1,`. `,e.title]', 'children:e.nbNoNum?[e.title]:[Bye(e)??e.lessonNo??t+1,`. `,e.title]'),
  # topic numbers in the Advanced view (core topics after the chapters)
  ('tnum', 'function nbTopicNum(e){if(e.num)return e.num;', 'function nbTopicNum(e){if(e.nbAdvNum&&nbCourse()===`adv`)return e.nbAdvNum;if(e.num)return e.num;'),
+ # marker fix: tiny values (e.g. 10^-7 vs 11^-7) were treated as equal by the absolute tolerance
+ ('zi', 'let c=Math.max(1,Math.abs(o),Math.abs(s));if(Math.abs(o-s)>1e-7*c)return!1}return r>=3}', 'let c=Math.max(1,Math.abs(o),Math.abs(s));if(Math.abs(o-s)>1e-7*c)return!1;let mx=Math.max(Math.abs(o),Math.abs(s));if(mx<1e-3&&mx>1e-12&&Math.abs(o-s)>1e-6*mx)return!1}return r>=3}'),
  # Path chips
  ('s7', 'e.tag===`extension`&&(0,b.jsx)(`span`,{className:`chip chip-ext`',
         'e.nbPath&&(0,b.jsx)(`span`,{className:`chip chip-path`,title:`NESA Stage 5 Path content (${e.nbPath==`Stn`?`Standard`:e.nbPath==`Ext`?`Extension`:e.nbPath==`Adv`?`Advanced`:e.nbPath})`,children:`Path: ${e.nbPath}`}),e.tag===`extension`&&(0,b.jsx)(`span`,{className:`chip chip-ext`'),

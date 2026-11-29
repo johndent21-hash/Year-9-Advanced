@@ -9,7 +9,7 @@ const { chromium } = require('playwright'); const path = require('path'); const 
   await p.goto('file://' + path.resolve(file)); await p.waitForFunction(() => window.__P6, null, { timeout: 30000 });
   const res = await p.evaluate(([sel, n]) => {
     const P6 = window.__P6, CL = window.__CL, HU = window.__HU, R7 = window.__R7;
-    const plain = h => String(h ?? '').replace(/<svg[\s\S]*?<\/svg>/g, ' ').replace(/<sup>(.*?)<\/sup>/g, '^$1').replace(/<span class="fn">([\s\S]*?)<\/span><span class="fd">([\s\S]*?)<\/span>/g, '[$1]/[$2]').replace(/<[^>]+>/g, '').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
+    const plain = h => String(h ?? '').replace(/<svg[\s\S]*?<\/svg>/g, ' ').replace(/<sup class="root-idx">3<\/sup><span class="rs">√<\/span>/g, '∛').replace(/<sup>(.*?)<\/sup>/g, '^$1').replace(/<span class="fn">([\s\S]*?)<\/span><span class="fd">([\s\S]*?)<\/span>/g, '[$1]/[$2]').replace(/<[^>]+>/g, '').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
     let skills = [];
     const adv = P6.filter(t => t.course === 'adv');
     if (sel === 'adv') { const seen = new Set(); for (const t of adv) for (const s of t.skills) if (s.nbAdv && !seen.has(s.id)) { seen.add(s.id); skills.push(s) } }
@@ -17,8 +17,8 @@ const { chromium } = require('playwright'); const path = require('path'); const 
     else { const all = {}; for (const t of [...adv, ...P6]) for (const s of t.skills) all[s.id] = all[s.id] || s; skills = sel.split(',').map(id => all[id]).filter(Boolean) }
     const swapFactors = s => { const m = s.match(/^(-?\d*)((?:\([^()]*\)(?:\^\d+)?)+)$/); if (!m) return null; const parts = m[2].match(/\([^()]*\)(?:\^\d+)?/g); if (parts.length < 2) return null; return m[1] + parts.slice().reverse().join('') };
     const accepts = (q) => { const a = q.answer, r = []; switch (a.kind) {
-      case 'num': { const v = a.dp != null ? (Math.sign(a.value) || 1) * Number(Math.round(Number(Math.abs(a.value) + 'e' + a.dp)) + 'e-' + a.dp) : a.value; r.push(a.dp != null ? v.toFixed(a.dp) : String(Number(v.toPrecision(12)))); if (v < 0) r.push('−' + (a.dp != null ? Math.abs(v).toFixed(a.dp) : String(Math.abs(v)))); break }
-      case 'frac': { const g = (x, y) => { x = Math.abs(x); y = Math.abs(y); for (; y;)[x, y] = [y, x % y]; return x }; const k = g(a.n, a.d) || 1; r.push(a.d / k === 1 ? String(a.n / k) : `${a.n / k}/${a.d / k}`); break }
+      case 'num': { const v = a.dp != null ? (Math.sign(a.value) || 1) * Number(Math.round(Number(Math.abs(a.value) + 'e' + a.dp)) + 'e-' + a.dp) : a.value; const fmtv = x => { let t = String(Number(x.toPrecision(12))); if (/e/.test(t)) t = Number(x.toPrecision(12)).toFixed(20).replace(/0+$/, '').replace(/\.$/, ''); return t }; r.push(a.dp != null ? v.toFixed(a.dp) : fmtv(v)); if (v < 0) r.push('−' + (a.dp != null ? Math.abs(v).toFixed(a.dp) : String(Math.abs(v)))); break }
+      case 'frac': { const g = (x, y) => { x = Math.abs(x); y = Math.abs(y); for (; y;)[x, y] = [y, x % y]; return x }; const k = g(a.n, a.d) || 1, nn = a.n / k, dd = a.d / k; if (a.mixed && Math.abs(nn) > dd && dd !== 1) r.push(`${nn < 0 ? '-' : ''}${Math.floor(Math.abs(nn) / dd)} ${Math.abs(nn) % dd}/${dd}`); else r.push(dd === 1 ? String(nn) : `${nn}/${dd}`); break }
       case 'expr': { r.push(a.expr, a.expr.replace(/\s+/g, ''), a.expr.replace(/-/g, '−').replace(/\*/g, '×')); if (a.showText) r.push(a.showText); if (a.form === 'factorised') { const s2 = swapFactors(a.expr.replace(/\s+/g, '')); if (s2) r.push(s2) } break }
       case 'nums': r.push(a.values.join(', '), a.values.slice().reverse().join(', ')); break;
       case 'point': r.push(`(${a.x}, ${a.y})`); break;

@@ -18,7 +18,7 @@ function NbNavCourse(){let l=Ai({select:e=>e.location}),s=l.search||{},p=l.pathn
 
 /* ---------- Typed surds ---------- */
 function nbHasFn(e){return!!e&&typeof e==`object`&&(e.t===`fn`||nbHasFn(e.a)||nbHasFn(e.b))}
-function nbRootKeys(e){let x=String(e.expr||``),k=[];(e.form===`surd`||e.form===`entire`||/sqrt/.test(x))&&k.push(d7(`√`,`√`,`square root: type √ then the number, e.g. 3√5`));/cbrt/.test(x)&&k.push(d7(`∛`,`∛`,`cube root, e.g. ∛20`));return k}
+function nbRootKeys(e){let x=String(e.expr||``),k=[];(e.form===`surd`||e.form===`entire`||e.form===`radical`||/sqrt/.test(x))&&k.push(d7(`√`,`√`,`square root: type √ then the number, e.g. 3√5`));/cbrt/.test(x)&&k.push(d7(`∛`,`∛`,`cube root, e.g. ∛20`));return k}
 function nbSqFree(n){if(!Number.isInteger(n)||n<2)return!1;for(let k=2;k*k<=n;k++)if(n%(k*k)===0)return!1;return!0}
 function nbGcd2(a,c){a=Math.abs(a);c=Math.abs(c);for(;c;)[a,c]=[c,a%c];return a}
 function nbNumOf(e){for(;e&&e.t===`paren`;)e=e.a;if(!e)return null;if(e.t===`num`)return e.v;if(e.t===`neg`){let v=nbNumOf(e.a);return v===null?null:-v}return null}
@@ -61,3 +61,6 @@ function NbProof({q:e,value:t,onChange:n,onEnter:r,state:i,locked:a}){let A=e.an
    its numerator/denominator degrees are no higher than the simplified answer's (e.nd, e.dd). */
 function nbPolyDeg(e){let m;try{m=rL(e)}catch(z){return null}if(!m)return null;let d=0;m.forEach(({m:mm})=>{let s=0;for(const k2 of Object.keys(mm))s+=mm[k2];d=Math.max(d,s)});return d}
 function nbRatForm(t,A){let e=t;for(;e&&e.t===`paren`;)e=e.a;let neg=!1;for(;e&&(e.t===`neg`||e.t===`paren`);){if(e.t===`neg`)neg=!neg;e=e.a}let num=e,den=null;if(e&&e.t===`div`){num=e.a;den=e.b}const dn=nbPolyDeg(num),dd=den?nbPolyDeg(den):0;if(dn===null||dd===null)return{ok:!1,why:`Write your answer as one fraction: (top)/(bottom).`};if(dd>(A.dd??0)||dn>(A.nd??0))return{ok:!1,why:`Cancel the common factors.`};if(A.dd&&!den)return{ok:!1,why:`Write your answer as one fraction.`};return{ok:!0}}
+
+/* radical form: uses a root sign and no fractional powers */
+function nbRadForm(t){const fp=e=>!!e&&typeof e==`object`&&(e.t===`pow`&&(()=>{let v;try{v=JI(e.b,{})}catch(z){v=NaN}return!Number.isInteger(v)})()||fp(e.a)||fp(e.b));return nbHasFn(t)&&!fp(t)?{ok:!0}:{ok:!1,why:`Write it with a root sign (√ or ∛), not a fractional index.`}}
