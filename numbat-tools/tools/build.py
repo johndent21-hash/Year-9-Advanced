@@ -51,12 +51,22 @@ P = [
  # teacher pages
  ('vxe', 'children:m6.map(e=>(0,b.jsxs)(`option`,{value:e,children:[`Year `,e]},e))})]}),(0,b.jsxs)(`label`,{className:`grid min-w-56 gap-1',
          'children:m6.map(e=>(0,b.jsxs)(`option`,{value:e,children:[`Year `,e]},e))})]}),t===9&&(0,b.jsx)(NbCourseSwitch,{compact:!0}),(0,b.jsxs)(`label`,{className:`grid min-w-56 gap-1'),
- ('yxe', 'children:m6.map(e=>(0,b.jsx)(`optgroup`,{label:`Year ${e}`,children:v6(e)',
-         'children:m6.map(e=>(0,b.jsx)(`optgroup`,{label:`Year ${e}${e===9?(nbCourse()===`adv`?` Advanced`:` Standard`):``}`,children:v6(e)'),
+ ('yxe', 'children:m6.map(e=>(0,b.jsx)(`optgroup`,{label:`Year ${e}`,children:v6(e).map(e=>(0,b.jsx)(`option`,{value:e.id,children:e.title},e.id))},e))',
+         'children:nbTaskYears(m6).map(g=>(0,b.jsx)(`optgroup`,{label:g.label,children:g.topics.map(e=>(0,b.jsx)(`option`,{value:e.id,children:e.title},e.id))},g.key))'),
  ('cxe', 'onClick:()=>r(e),children:[`Year `,e]},e))})]}),(0,b.jsx)(`div`,{className:`grid gap-3 lg:grid-cols-2`,children:c.map(',
          'onClick:()=>r(e),children:[`Year `,e]},e))})]}),s===9&&(0,b.jsx)(NbCourseSwitch,{compact:!0}),(0,b.jsx)(`div`,{className:`grid gap-3 lg:grid-cols-2`,children:c.map('),
  ('parent', '(0,b.jsxs)(`div`,{className:`grid gap-3 md:grid-cols-3`,children:[(0,b.jsxs)(`div`,{className:`panel grid content-start gap-2 p-4`,children:[(0,b.jsx)(`p`,{className:`text-sm font-bold text-muted-foreground`,children:`In class`})',
             'n.class.year===9&&(0,b.jsx)(NbCourseSwitch,{compact:!0}),(0,b.jsxs)(`div`,{className:`grid gap-3 md:grid-cols-3`,children:[(0,b.jsxs)(`div`,{className:`panel grid content-start gap-2 p-4`,children:[(0,b.jsx)(`p`,{className:`text-sm font-bold text-muted-foreground`,children:`In class`})'),
+ # teacher/parent components subscribe to the course so they re-render in place (NbKeyed does not remount these routes)
+ ('sub_vxe', 'function vxe({report:e}){let[t,n]=', 'function vxe({report:e}){nbUseCourse();let[t,n]='),
+ ('sub_cxe', 'function Cxe(){let{id:e}=N9.useSearch(),', 'function Cxe(){nbUseCourse();let{id:e}=N9.useSearch(),'),
+ ('sub_be', 'function $be({example:e,childId:t}){let n=qbe(e,t),', 'function $be({example:e,childId:t}){nbUseCourse();let n=qbe(e,t),'),
+ ('sub_yxe', 'function yxe({report:e}){let{token:t}=Sc(),', 'function yxe({report:e}){nbUseCourse();let{token:t}=Sc(),'),
+ # printed worksheets: proofs get Given/To prove, a blank statement-reason table and the choice bank; the key shows the model proof once
+ ('ws_key', 'let n=s?`<b>${NB_L[e.answer.correct]}</b> ${e.answer.options[e.answer.correct]}`:`<b>${i7(e).replace(/\\s+([°′″])/g,`$1`)}</b>`;c+=`<li value="${a}"><span class="mx">${n}</span>${t.worked&&e.steps&&e.steps.length?',
+            'let n=e.answer.kind===`proof`?nbProofPrint(e.answer,!0):s?`<b>${NB_L[e.answer.correct]}</b> ${e.answer.options[e.answer.correct]}`:`<b>${i7(e).replace(/\\s+([°′″])/g,`$1`)}</b>`;c+=`<li value="${a}"><span class="mx">${n}</span>${t.worked&&e.steps&&e.steps.length&&e.answer.kind!==`proof`?'),
+ ('ws_q', 'c+=s?`<ol class="opts">${e.answer.options.map((e,t)=>', 'c+=e.answer.kind===`proof`?nbProofPrint(e.answer,!1):s?`<ol class="opts">${e.answer.options.map((e,t)=>'),
+ ('ws_css', '.q.wide .dgw svg{max-height:70mm}</style>', '.q.wide .dgw svg{max-height:70mm}${NB_PP_CSS}</style>'),
  # structured proof input
  ('mc', ',g.kind===`mc`){let c=g.options.some(', ',g.kind===`proof`)return(0,b.jsx)(NbProof,{q:e,value:t,onChange:n,onEnter:r,state:i,locked:a});if(g.kind===`mc`){let c=g.options.some('),
  # marker: proofs, exact surd answers
@@ -106,7 +116,7 @@ def build(src, out, test_out, extra_css):
     open(out, 'w', encoding='utf8').write(s)
     k = 'nbMoreVar(p6);'
     assert s.count(k) == 1
-    t = s.replace(k, k + 'window.__P6=p6;window.__CL=CL;window.__HU=hu;window.__R7=r7;window.__I7=i7;window.__KI=KI;window.__NB={nbSurdForm,nbProofMark,nbCourse,nbSetCourse,b5,v6,b6,x6,aye};', 1)
+    t = s.replace(k, k + 'window.__P6=p6;window.__CL=CL;window.__HU=hu;window.__R7=r7;window.__I7=i7;window.__KI=KI;window.__NB={nbSurdForm,nbProofMark,nbCourse,nbSetCourse,b5,v6,b6,x6,aye,nbSheet,nbLevels};', 1)
     SKEL_PRE = '<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>\n'
     open(test_out, 'w', encoding='utf8').write(SKEL_PRE + t + '\n</body></html>')
     return len(s.encode('utf8'))

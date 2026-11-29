@@ -11,7 +11,15 @@ function nbUseCourse(){return(0,_.useSyncExternalStore)(f=>(NB_CSUB.add(f),()=>N
 /* Year 9 core topics the NCM 9 Advanced book does not cover: shown after the chapters in the Advanced view */
 var NB_ADV_EXTRA=[`y9-compound`,`y9-data-box`,`y9-bivariate`,`y9-nonlinear`];
 function nbInCourse(t){if(!t||t.year!==9)return!0;return nbCourse()===`adv`?t.course===`adv`||NB_ADV_EXTRA.includes(t.id):t.course!==`adv`}
-function NbKeyed({children:e}){let c=nbUseCourse();return(0,b.jsx)(_.Fragment,{children:e},c)}
+/* Student pages remount on a course change so every list re-reads the course. Teacher and parent pages keep their
+   state (tab, chosen year, filters): their components subscribe with nbUseCourse() and re-render in place. */
+function NbKeyed({children:e}){let c=nbUseCourse(),p=Ai({select:e=>e.location.pathname});return(0,b.jsxs)(_.Fragment,{children:[(0,b.jsx)(NbCourseHint,{}),e]},/^\/(teacher|parent)/.test(p)?`k`:c)}
+/* A Year 9 topic page outside the chosen course gets a one-line pointer to the matching chapter in that course
+   (NCM 9 Standard and Advanced share chapter numbers 1-13). */
+const NB_STD_CH=[`y9-algebra`,`y9-pythagoras`,`y9-numeracy`,`y9-trigonometry`,`y9-indices`,`y9-geometry`,`y9-equations`,`y9-finance`,`y9-data`,`y9-measurement`,`y9-coordinate`,`y9-probability`,`y9-similar`];
+function nbOtherCourseTopic(id){const i=NB_STD_CH.indexOf(id);if(i>=0)return`y9a-ch${String(i+1).padStart(2,`0`)}`;if(id===`y9-trig-b`)return`y9a-ch04`;const m=/^y9a-ch(\d\d)$/.exec(id||``);return m?NB_STD_CH[+m[1]-1]??null:null}
+function NbCourseHint(){let c=nbUseCourse(),l=Ai({select:e=>e.location}),p=l.pathname,id=(l.search||{}).id;if(p!==`/topic`&&p!==`/test`)return null;let t=x6(id);if(!t||t.year!==9||nbInCourse(t))return null;let o=nbOtherCourseTopic(id),ot=o?x6(o):null,adv=c===`adv`;
+ return(0,b.jsxs)(`p`,{className:`nb-course-hint`,role:`note`,children:[`This is a Year 9 ${adv?`Standard`:`Advanced`} topic, and your Year 9 course is set to ${adv?`Advanced`:`Standard`}. `,ot?(0,b.jsx)(ii,{to:`/topic`,search:{id:o},className:`font-bold text-primary`,children:`Go to the matching ${adv?`Advanced chapter: Chapter ${+o.slice(6)}, `:`Standard topic: `}${ot.title}`}):null]})}
 function NbCourseSwitch({compact:e}){let c=nbUseCourse();return(0,b.jsxs)(`div`,{className:h8(`nb-course`,e&&`nb-course-sm`),children:[(0,b.jsx)(`span`,{className:`nb-course-label`,id:e?`nb-cs-l2`:`nb-cs-l`,children:`Year 9 course`}),(0,b.jsx)(`div`,{className:`tabs`,role:`radiogroup`,"aria-labelledby":e?`nb-cs-l2`:`nb-cs-l`,children:[[`std`,`Standard`],[`adv`,`Advanced`]].map(([k,l])=>(0,b.jsx)(`button`,{type:`button`,role:`radio`,"aria-checked":c===k,className:c===k?`active`:``,onClick:()=>nbSetCourse(k),children:l},k))}),e?null:(0,b.jsx)(`span`,{className:`nb-course-note`,children:c===`adv`?`New Century Maths 9 Advanced, chapter by chapter. Path lessons count as core.`:`New Century Maths 9 Standard. Advanced-only lessons appear as extension.`})]})}
 /* Header/sidebar version: only on Year 9 pages (v5 shows it in the sidebar; hidden on narrow screens via CSS) */
 function NbNavCourse(){let l=Ai({select:e=>e.location}),s=l.search||{},p=l.pathname,y=0;try{if(p===`/home`)y=Number(s.year??hc(`numbat.guestYear`));else if(p===`/topic`||p===`/test`)y=x6(s.id)?.year;else if(p===`/lesson`)y=b6(s.id)?.topic.year}catch(e){}return y===9?(0,b.jsx)(`div`,{className:`nb-nav-course`,children:(0,b.jsx)(NbCourseSwitch,{compact:!0})}):null}
@@ -64,3 +72,13 @@ function nbRatForm(t,A){let e=t;for(;e&&e.t===`paren`;)e=e.a;let neg=!1;for(;e&&
 
 /* radical form: uses a root sign and no fractional powers */
 function nbRadForm(t){const fp=e=>!!e&&typeof e==`object`&&(e.t===`pow`&&(()=>{let v;try{v=JI(e.b,{})}catch(z){v=NaN}return!Number.isInteger(v)})()||fp(e.a)||fp(e.b));return nbHasFn(t)&&!fp(t)?{ok:!0}:{ok:!1,why:`Write it with a root sign (√ or ∛), not a fractional index.`}}
+
+/* Task setting: Year 9 lists both courses as separate groups (current course first), so a teacher can set either. */
+function nbTaskYears(ys){const out=[];for(const y of ys){if(y!==9){out.push({key:String(y),label:`Year ${y}`,topics:v6(y)});continue}
+ const std=p6.filter(t=>t.year===9&&t.course!==`adv`),adv=nbSortT(p6.filter(t=>t.year===9&&(t.course===`adv`||NB_ADV_EXTRA.includes(t.id))));
+ const g=[{key:`9a`,label:`Year 9 Advanced`,topics:adv},{key:`9s`,label:`Year 9 Standard`,topics:std}];if(nbCourse()!==`adv`)g.reverse();out.push(...g)}return out}
+/* Printed proofs (worksheets): question shows Given / To prove, a blank table and the choice bank; key shows the model proof. */
+const NB_PP_CSS=`.nb-pp-wrap{clear:both;margin-top:1.5mm}.nb-pp-wrap p{margin:.6mm 0}.nb-pp{width:100%;border-collapse:collapse;margin:1.5mm 0 2mm}.nb-pp th,.nb-pp td{border:.3mm solid #999;padding:1mm 2mm;text-align:left;font-size:9.5pt;vertical-align:top}.nb-pp.blank td{height:9mm}.nb-pp td:first-child,.nb-pp th:first-child{width:6mm;text-align:center}.nb-pp td:nth-child(3),.nb-pp th:nth-child(3){width:42%}.nb-pp-bank{display:grid;grid-template-columns:1fr 1fr;gap:4mm;font-size:8.5pt;break-inside:avoid}.nb-pp-bank ol{margin:.5mm 0 0;padding-left:5mm}.nb-pp-bank li{border:0;padding:0}`;
+function nbProofPrint(a,key){const aim=/^Find/.test(a.toProve||``)?`Aim`:`To prove`,head=`<p><b>Given:</b> ${a.given}</p><p><b>${aim}:</b> ${a.toProve}</p>`;
+ if(key)return`<div class="nb-pp-wrap"><table class="nb-pp"><thead><tr><th>#</th><th>Statement</th><th>Reason</th></tr></thead><tbody>${a.rows.map((x,i)=>`<tr><td>${i+1}</td><td>${a.statements[x.s]}</td><td>${a.reasons[x.r]}</td></tr>`).join(``)}</tbody></table></div>`;
+ return`<div class="nb-pp-wrap">${head}<table class="nb-pp blank"><thead><tr><th>#</th><th>Statement</th><th>Reason</th></tr></thead><tbody>${a.rows.map((x,i)=>`<tr><td>${i+1}</td><td></td><td></td></tr>`).join(``)}</tbody></table><div class="nb-pp-bank"><div><b>Statements to choose from</b><ol type="a">${a.statements.map(s=>`<li>${s}</li>`).join(``)}</ol></div><div><b>Reasons to choose from</b><ol type="i">${a.reasons.map(s=>`<li>${s}</li>`).join(``)}</ol></div></div></div>`}

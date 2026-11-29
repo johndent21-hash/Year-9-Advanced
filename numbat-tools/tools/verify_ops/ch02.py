@@ -73,3 +73,21 @@ def tf(q, m, a):
 OPS['tf'] = tf
 OPS['box3d'] = lambda q, m, a: (abs(a['value'] - math.sqrt(sum(d * d for d in m['dims']))) < 1e-9, 'box')
 OPS['isohyp'] = lambda q, m, a: (a['value'] == m['s'], 'iso')
+import math as _m
+def _polys(svg):
+    return [[tuple(map(float, p.split(','))) for p in m_.group(1).split()] for m_ in re.finditer(r'<polygon class="sh[^"]*" points="([^"]+)"', svg or '')]
+_pyth_base = OPS['pyth']
+def pyth_dg(q, m, a):
+    ok, why = _pyth_base(q, m, a)
+    if not ok or not q.get('diagram'): return ok, why
+    P = _polys(q['diagram'])[0]; R, A, B = P
+    u = (A[0] - R[0], A[1] - R[1]); v = (B[0] - R[0], B[1] - R[1])
+    ang = _m.degrees(_m.acos((u[0] * v[0] + u[1] * v[1]) / (_m.hypot(*u) * _m.hypot(*v))))
+    if abs(ang - 90) > 0.5: return False, f'right angle drawn as {ang:.1f}'
+    # drawn legs in proportion to the true legs unless distorted (ratio > 3.2)
+    x, y = (float(sp.N(V(t))) for t in m['legs'])
+    legs = (x, y) if m['want'] == 'hyp' else (min(x, y), (max(x, y) ** 2 - min(x, y) ** 2) ** .5)
+    r_true = max(legs) / min(legs); r_draw = max(_m.hypot(*u), _m.hypot(*v)) / min(_m.hypot(*u), _m.hypot(*v))
+    if r_true <= 3.2 and abs(r_draw - r_true) > 0.02 * r_true: return False, f'legs drawn {r_draw:.2f} vs {r_true:.2f}'
+    return True, ''
+OPS['pyth'] = pyth_dg

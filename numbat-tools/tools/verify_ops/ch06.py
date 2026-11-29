@@ -90,3 +90,24 @@ def psumreg(q, m, a):
     return abs(a['value'] - v) < 1e-9 and (a.get('dp') == 1 or v * 10 == int(v * 10)), 'psumreg'
 OPS['psumreg'] = psumreg
 OPS['diagn'] = lambda q, m, a: (a['value'] * (a['value'] - 3) // 2 == m['d'], 'diagn')
+import math as _m
+def _polys(svg):
+    return [[tuple(map(float, p.split(','))) for p in m_.group(1).split()] for m_ in re.finditer(r'<polygon class="sh[^"]*" points="([^"]+)"', svg or '')]
+def _ang(P, i):
+    A, B, C = P[i], P[(i + 1) % 3], P[(i + 2) % 3]
+    u = (B[0] - A[0], B[1] - A[1]); v = (C[0] - A[0], C[1] - A[1])
+    return _m.degrees(_m.acos((u[0] * v[0] + u[1] * v[1]) / (_m.hypot(*u) * _m.hypot(*v))))
+_ce = OPS['chainExt']
+def chainExt_dg(q, m, a):
+    ok, why = _ce(q, m, a)
+    P = _polys(q['diagram'])[0]
+    if abs(_ang(P, 0) - m['a']) > 1 or abs(_ang(P, 1) - m['b']) > 1: return False, f'angles drawn {_ang(P,0):.0f},{_ang(P,1):.0f} vs {m["a"]},{m["b"]}'
+    return ok, why
+OPS['chainExt'] = chainExt_dg
+_ci = OPS['chainIso']
+def chainIso_dg(q, m, a):
+    ok, why = _ci(q, m, a)
+    P = _polys(q['diagram'])[0]
+    if abs(_ang(P, 0) - m['a']) > 1 or abs(_ang(P, 1) - _ang(P, 2)) > 0.5: return False, 'iso drawn wrong'
+    return ok, why
+OPS['chainIso'] = chainIso_dg

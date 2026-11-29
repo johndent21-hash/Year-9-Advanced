@@ -23,3 +23,4 @@
 
 .nb-proof-full{grid-column:1/-1;margin:0;font-size:.85rem;line-height:1.35}
 .nb-proof-full span{color:hsl(var(--muted-foreground))}
+.nb-course-hint{margin:0 0 1rem;padding:.6rem .9rem;border-radius:.75rem;border:1px solid hsl(var(--border));background:hsl(var(--card));font-size:.9rem;line-height:1.45}

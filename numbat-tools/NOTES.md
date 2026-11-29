@@ -57,3 +57,16 @@ EQU-P-01 inequalities(3); EQU-P-02 completing square, quad formula, method choic
 - Ch7 DONE (11 skills; 9900; zero). pi parsing fix in app (patch ide). Ch8 DONE (REUSE all + PP08; 6300; zero).
 - Ch9 DONE (8 skills; 7200; zero; NOTE y9-dat-bias Std low variety 6-11 per level: written scenario bank — report).
 - Ch10 DONE (12 skills; 10800; zero; y9a-pyramid rebuilt with diagrams; NOTE Std y9-mea-precision L1 variety 18).
+- Ch11 DONE (15 skills; 13500; zero; quadgraph & circle rebuilt with plotted graphs).
+- Ch12 DONE (7 skills; 6300; zero). Venn set-notation variant; 12.05 combined tree card.
+- Ch13 DONE (10800; zero). Review topic y9a-review (13 mixes, 32-item test, 90 min) DONE (11700; zero).
+- Screens main: course/chapter/lesson/diagram/surd/proof/test/teacher reviewed. Next: v5 shots, teacher side, publish, Drive v2, repo sync.
+- Final fixes: parallel arrows (PAR helper) on Ch6/Ch13 diagrams; teacher task select lists both Y9 courses (nbTaskYears);
+  teacher/parent pages re-render in place on course change (NbKeyed no remount on /teacher*, /parent; nbUseCourse in vxe/Cxe/$be/yxe);
+  printed worksheets handle proofs (nbProofPrint, NB_PP_CSS); NbCourseHint on Y9 topic pages outside the chosen course.
+- Final verification: all 14 sets zero mismatches (verify/all.log); regression 1701 levels, 57 tests, no list diffs.
+- PUBLISHED: main v45 (1795951934-1560), v5 v7 (1795951925-6f35); capabilities downloads kept; live re-read + loaded OK.
+- Drive: Yr7-9_Numbat_Maths_Textbook_Exercise_Coverage_v2 (1xdZ7c8lwabq4b74M_vh8u0st4UBxoPS96COh6vGMOjo) in Numbat Maths folder;
+  tabs Summary (formulas), Coverage (Adv rows D337:F453), NESA (355 dot points; tools/nesa_map.py).
+- NOT DONE (optional): ncm9a class-games book -> /worksheet multi-set page, exit tickets, class games have no Advanced chapters.
+- Pre-existing (not fixed): teacher-page header overflows at <=365px in main and v5 (Topics button clipped).

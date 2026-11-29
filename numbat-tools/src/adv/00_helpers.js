@@ -77,6 +77,8 @@ const RA=(V,P2,Q,s=12)=>{const u=unit(sub2(P2,V)),v=unit(sub2(Q,V));return PL([[
 /* angle arc at V from ray VP to ray VQ (smaller angle); n arcs for equal-angle marks */
 const ARC=(V,P2,Q,r=22,n=1)=>{let s=``;for(let i=0;i<n;i++){const rr=r+i*5,u=unit(sub2(P2,V)),v=unit(sub2(Q,V)),a=[V[0]+u[0]*rr,V[1]+u[1]*rr],c=[V[0]+v[0]*rr,V[1]+v[1]*rr],cr=u[0]*v[1]-u[1]*v[0];s+=`<path class="arc" d="M${f1(a[0])} ${f1(a[1])} A${rr} ${rr} 0 0 ${cr>0?1:0} ${f1(c[0])} ${f1(c[1])}"/>`}return s};
 /* equal-side tick marks (n ticks) at the middle of PQ */
+/* parallel-line arrow marks: n chevrons pointing from P2 towards Q, centred at fraction `at` */
+const PAR=(P2,Q,n=1,at=.5)=>{const u=unit(sub2(Q,P2)),c0=[P2[0]+(Q[0]-P2[0])*at,P2[1]+(Q[1]-P2[1])*at];let s=``;for(let i=0;i<n;i++){const o=(i-(n-1)/2)*6,m=[c0[0]+u[0]*(o+3),c0[1]+u[1]*(o+3)];s+=PL([[m[0]-u[0]*7-u[1]*5,m[1]-u[1]*7+u[0]*5],[m[0],m[1]],[m[0]-u[0]*7+u[1]*5,m[1]-u[1]*7-u[0]*5]],`ln`)}return s};
 const TICK=(P2,Q,n=1)=>{const m=mid(P2,Q),u=unit(sub2(Q,P2)),nv=[-u[1],u[0]];let s=``;for(let i=0;i<n;i++){const o=(i-(n-1)/2)*5,c=[m[0]+u[0]*o,m[1]+u[1]*o];s+=LN(c[0]-nv[0]*6,c[1]-nv[1]*6,c[0]+nv[0]*6,c[1]+nv[1]*6,`tk`)}return s};
 /* label placed outside a polygon edge (centroid C), offset d */
 const EDGE=(P2,Q,C,t,d=14,cl=`small`)=>{const m=mid(P2,Q),u=unit(sub2(Q,P2));let nv=[-u[1],u[0]];if((C[0]-m[0])*nv[0]+(C[1]-m[1])*nv[1]>0)nv=[-nv[0],-nv[1]];return TX(m[0]+nv[0]*d,m[1]+nv[1]*d,t,`middle`,cl)};
